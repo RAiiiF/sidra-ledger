@@ -1,0 +1,119 @@
+[
+{"day":1,"week":1,"id":"d01","title":["The accounting equation","المعادلة المحاسبية"],
+"analogy":["Think of a house bought with a mortgage. The house is what you have. The mortgage is the bank's claim. What is left is your claim.","تخيل بيتًا اشتريته بقرض عقاري. البيت هو ما تملكه، والقرض هو حق البنك، وما يتبقى هو حقك أنت."],
+"rule":["Assets = Liabilities + Equity. Every transaction keeps the two sides equal.","الأصول = الالتزامات + حقوق الملكية. كل عملية تُبقي الطرفين متساويين."],
+"example":["Sidra Co. has SAR 500,000 of assets and owes SAR 200,000. The owners' claim is SAR 300,000.","لدى شركة السدرة أصول بقيمة 500,000 ريال وعليها 200,000 ريال. حق الملاك 300,000 ريال."],
+"ref":"Conceptual Framework 4.3, 4.26, 4.63",
+"skills":[
+{"id":"eq-solve","variants":[
+{"t":"num","vars":{"a":[500000,900000,10000],"l":[100000,400000,10000]},"q":["Sidra Co. has assets of SAR {a} and liabilities of SAR {l}. What is equity?","أصول شركة السدرة {a} ريال والتزاماتها {l} ريال. كم حقوق الملكية؟"],"a":"a-l","why":["Equity = assets − liabilities = {a} − {l} = {a-l}.","حقوق الملكية = الأصول − الالتزامات = {a} − {l} = {a-l}."]},
+{"t":"num","vars":{"l":[100000,400000,10000],"e":[200000,600000,10000]},"q":["A branch has liabilities of SAR {l} and equity of SAR {e}. What are its total assets?","فرع التزاماته {l} ريال وحقوق ملكيته {e} ريال. كم إجمالي أصوله؟"],"a":"l+e","why":["Assets = liabilities + equity = {l} + {e} = {l+e}.","الأصول = الالتزامات + حقوق الملكية = {l} + {e} = {l+e}."]},
+{"t":"num","vars":{"a":[600000,900000,5000],"e":[100000,500000,5000]},"q":["A supplier's company shows assets of SAR {a} and equity of SAR {e}. How much does it owe?","شركة مورّد تُظهر أصولًا بمبلغ {a} ريال وحقوق ملكية {e} ريال. كم عليها من التزامات؟"],"a":"a-e","why":["Liabilities = assets − equity = {a} − {e} = {a-e}.","الالتزامات = الأصول − حقوق الملكية = {a} − {e} = {a-e}."]}
+]},
+{"id":"eq-effect","variants":[
+{"t":"mc","vars":{"x":[20000,90000,5000]},"q":["Sidra borrows SAR {x} from a bank. What happens?","اقترضت السدرة {x} ريال من البنك. ماذا يحدث؟"],"o":[["Assets up, liabilities up","تزيد الأصول وتزيد الالتزامات"],["Assets up, equity up","تزيد الأصول وتزيد حقوق الملكية"],["Liabilities up, equity down","تزيد الالتزامات وتنقص حقوق الملكية"],["No change at all","لا يتغير شيء"]],"why":["Cash comes in and a debt is created. A loan is not income.","يدخل النقد وينشأ دين. القرض ليس دخلًا."]},
+{"t":"mc","vars":{"x":[20000,90000,5000]},"q":["Sidra buys equipment for SAR {x} and pays cash. What happens to total assets?","اشترت السدرة معدات بمبلغ {x} ريال نقدًا. ما أثر ذلك على إجمالي الأصول؟"],"o":[["No change","لا يتغير"],["Up by {x}","يزيد بمبلغ {x}"],["Down by {x}","ينقص بمبلغ {x}"]],"why":["One asset (cash) becomes another (equipment). The total stays the same.","يتحول أصل (النقد) إلى أصل آخر (المعدات). الإجمالي لا يتغير."]},
+{"t":"mc","vars":{"x":[10000,60000,5000]},"q":["Sidra pays a supplier SAR {x} that it already owed. What happens?","سددت السدرة لمورّد {x} ريال كانت مستحقة عليها. ماذا يحدث؟"],"o":[["Assets down, liabilities down","تنقص الأصول وتنقص الالتزامات"],["Assets down, equity down","تنقص الأصول وتنقص حقوق الملكية"],["Liabilities down, equity up","تنقص الالتزامات وتزيد حقوق الملكية"]],"why":["Paying a debt is not a new expense. Cash and the payable both fall.","سداد الدين ليس مصروفًا جديدًا. ينقص النقد والذمم الدائنة معًا."]}
+]}
+]},
+{"day":2,"week":1,"id":"d02","title":["Assets","الأصول"],
+"analogy":["An asset is a fruit tree you control: it is yours to harvest, because of something that already happened.","الأصل مثل شجرة مثمرة تحت سيطرتك: ثمارها لك بسبب حدث وقع بالفعل."],
+"rule":["A present economic resource the company controls because of past events.","مورد اقتصادي حالي تسيطر عليه المنشأة نتيجة أحداث سابقة."],
+"example":["A customer owes Sidra SAR 40,000. Sidra has the right to collect it, so it is an asset.","عميل مدين للسدرة بمبلغ 40,000 ريال. للسدرة حق تحصيله، فهو أصل."],
+"ref":"Conceptual Framework 4.3–4.4",
+"skills":[
+{"id":"is-asset","variants":[
+{"t":"mc","q":["Which of these is an asset of Sidra?","أي مما يلي أصل من أصول السدرة؟"],"o":[["Money a customer owes Sidra","مبلغ مستحق على عميل للسدرة"],["Money Sidra owes a supplier","مبلغ مستحق على السدرة لمورّد"],["Salaries paid for last month's work","رواتب دُفعت عن عمل الشهر الماضي"]],"why":["A receivable is a right that will bring cash.","الذمة المدينة حق سيجلب نقدًا."]},
+{"t":"mc","q":["Which of these is an asset?","أي مما يلي أصل؟"],"o":[["Rent paid in advance for next year","إيجار مدفوع مقدمًا عن السنة القادمة"],["A bank loan","قرض بنكي"],["This month's electricity bill, not yet paid","فاتورة كهرباء هذا الشهر غير المسددة"]],"why":["Sidra has paid for a right it has not used yet.","السدرة دفعت مقابل حق لم تستخدمه بعد."]},
+{"t":"mc","q":["Which of these is NOT an asset of Sidra?","أي مما يلي ليس أصلًا للسدرة؟"],"o":[["Goods a supplier will deliver next year under an order, nothing paid","بضاعة سيسلمها مورّد العام القادم بموجب أمر شراء دون دفع"],["Goods in Sidra's warehouse held for sale","بضاعة في مستودع السدرة معدة للبيع"],["A delivery van Sidra owns","سيارة توصيل تملكها السدرة"]],"why":["An order alone gives no resource yet. Neither side has performed.","أمر الشراء وحده لا يمنح موردًا بعد، فلم ينفذ أي طرف التزامه."],"aud":["Are large open orders disclosed as commitments?","هل أُفصح عن أوامر الشراء الكبيرة المفتوحة ضمن الارتباطات؟"]}
+]},
+{"id":"asset-control","variants":[
+{"t":"mc","q":["Sidra holds a customer's goods for storage only. Are they Sidra's asset?","تحتفظ السدرة ببضاعة عميل للتخزين فقط. هل هي أصل للسدرة؟"],"o":[["No, Sidra does not control their economic benefit","لا، فالسدرة لا تسيطر على منافعها الاقتصادية"],["Yes, they are in its warehouse","نعم، لأنها في مستودعها"],["Yes, at half their value","نعم، بنصف قيمتها"]],"why":["Holding something is not controlling it.","حيازة الشيء لا تعني السيطرة عليه."],"aud":["At stock count, are third-party goods kept separate?","عند الجرد، هل تُفصل بضائع الغير؟"]},
+{"t":"mc","q":["Sidra's skilled staff are very valuable. Are they recorded as an asset?","موظفو السدرة المهرة ذوو قيمة كبيرة. هل يُسجلون أصلًا؟"],"o":[["No, the company does not control them enough","لا، فالمنشأة لا تسيطر عليهم بالقدر الكافي"],["Yes, at their yearly salary","نعم، بقيمة رواتبهم السنوية"],["Yes, at market value","نعم، بالقيمة السوقية"]],"why":["People can leave. The control needed for an asset is usually missing.","الموظف يستطيع المغادرة، فالسيطرة اللازمة للأصل غير متوفرة عادةً."]},
+{"t":"mc","q":["Sidra sends its own goods to a shop that sells them on commission. The goods are unsold. Whose inventory is it?","أرسلت السدرة بضاعتها إلى متجر يبيعها بالعمولة ولم تُبع بعد. مخزون من هي؟"],"o":[["Sidra's","مخزون السدرة"],["The shop's","مخزون المتجر"],["Nobody's until sold","لا تخص أحدًا حتى تُباع"]],"why":["Sidra still controls the goods. This is consignment stock.","لا تزال السدرة تسيطر على البضاعة، وهذه بضاعة أمانة."],"ref":"IFRS 15.B77–B78"}
+]}
+]},
+{"day":3,"week":1,"id":"d03","title":["Liabilities","الالتزامات"],
+"analogy":["A liability is an IOU you already signed, in writing or by your actions.","الالتزام كسند دين وقّعت عليه بالفعل، كتابةً أو بتصرفك."],
+"rule":["A present obligation to hand over an economic resource because of past events.","تعهد حالي بنقل مورد اقتصادي نتيجة أحداث سابقة."],
+"example":["Sidra received goods worth SAR 25,000 and has not paid. It owes the supplier.","استلمت السدرة بضاعة بقيمة 25,000 ريال ولم تسدد. عليها دين للمورّد."],
+"ref":"Conceptual Framework 4.26",
+"skills":[
+{"id":"is-liab","variants":[
+{"t":"mc","q":["Which of these is a liability?","أي مما يلي التزام؟"],"o":[["Salaries earned by staff but not yet paid","رواتب استحقها الموظفون ولم تُدفع"],["Next year's salaries","رواتب السنة القادمة"],["Money customers owe the company","مبالغ مستحقة على العملاء للشركة"]],"why":["The work is done, so the obligation exists now. Future work creates none yet.","العمل أُنجز فالالتزام قائم الآن. العمل المستقبلي لا ينشئ التزامًا بعد."]},
+{"t":"mc","q":["A customer paid Sidra for an installation not yet done. For Sidra this is:","دفع عميل للسدرة مقابل تركيب لم يُنفذ بعد. هذا بالنسبة للسدرة:"],"o":[["A liability","التزام"],["Revenue","إيراد"],["An asset only, nothing else","أصل فقط ولا شيء آخر"]],"why":["Cash is an asset, but Sidra still owes the service.","النقد أصل، لكن السدرة لا تزال مدينة بالخدمة."],"ref":"IFRS 15.106"},
+{"t":"mc","q":["Which of these is NOT a liability today?","أي مما يلي ليس التزامًا اليوم؟"],"o":[["A plan to buy a new van next year","خطة لشراء سيارة جديدة العام القادم"],["A supplier invoice for goods received","فاتورة مورّد عن بضاعة مستلمة"],["The unpaid balance of a bank loan","الرصيد غير المسدد من قرض بنكي"]],"why":["A plan creates no present obligation.","الخطة لا تنشئ تعهدًا حاليًا."]}
+]},
+{"id":"liab-or-not","variants":[
+{"t":"mc","q":["Sidra has used electricity in December. The bill arrives in January. At 31 December:","استهلكت السدرة الكهرباء في ديسمبر وتصل الفاتورة في يناير. في 31 ديسمبر:"],"o":[["There is a liability already","يوجد التزام بالفعل"],["No liability until the bill arrives","لا التزام حتى تصل الفاتورة"],["No liability until paid","لا التزام حتى السداد"]],"why":["The power was used. The paper only confirms the amount.","الكهرباء استُهلكت. الفاتورة تؤكد المبلغ فقط."],"aud":["Search for unrecorded liabilities: check invoices paid after year end.","ابحث عن التزامات غير مسجلة: افحص المدفوعات بعد نهاية السنة."]},
+{"t":"mc","q":["Sidra guarantees 1 year of free repairs on items it already sold. This is:","تضمن السدرة إصلاحًا مجانيًا لمدة سنة لأصناف باعتها. هذا:"],"o":[["An obligation to recognise, estimated if needed","تعهد يجب إثباته ولو بالتقدير"],["Nothing until an item breaks","لا شيء حتى يتعطل صنف"],["An asset","أصل"]],"why":["The sale already happened. The expected repair cost is a provision.","البيع تم بالفعل، وتكلفة الإصلاح المتوقعة مخصص."],"ref":"IAS 37.14; IFRS 15.B30","unsure":["Assumes a standard assurance warranty, not a separately sold one.","يفترض ضمان جودة عاديًا وليس ضمانًا يُباع منفصلًا."]},
+{"t":"mc","q":["The board says it may pay a bonus next year if profit is high. This year-end it is:","قال المجلس إنه قد يصرف مكافأة العام القادم إذا ارتفع الربح. في نهاية هذه السنة:"],"o":[["Not a liability","ليس التزامًا"],["A liability","التزام"],["Equity","حقوق ملكية"]],"why":["It depends on a future year and no promise binds the company now.","تعتمد على سنة قادمة ولا يوجد وعد يُلزم الشركة الآن."]}
+]}
+]},
+{"day":4,"week":1,"id":"d04","title":["Equity","حقوق الملكية"],
+"analogy":["Equity is what is left in the pot after everyone you owe has been served.","حقوق الملكية هي ما يبقى في القِدر بعد أن يأخذ كل الدائنين نصيبهم."],
+"rule":["The owners' remaining interest. Owner money in raises it. Dividends reduce it. Neither is income or expense.","الحصة المتبقية للملاك. أموال الملاك تزيدها، والتوزيعات تنقصها، ولا يُعدّ أي منهما دخلًا أو مصروفًا."],
+"example":["The owners put SAR 1,000,000 into Sidra: cash and share capital both rise.","وضع الملاك 1,000,000 ريال في السدرة: يزيد النقد ورأس المال معًا."],
+"ref":"Conceptual Framework 4.63, 4.68–4.69",
+"skills":[
+{"id":"owner-flows","variants":[
+{"t":"mc","vars":{"x":[100000,500000,50000]},"q":["The owners put in SAR {x} as new capital. This is:","أضاف الملاك {x} ريال رأس مال جديد. هذا:"],"o":[["An increase in equity, not revenue","زيادة في حقوق الملكية وليست إيرادًا"],["Revenue","إيراد"],["A liability","التزام"]],"why":["Money from owners is not earned from customers.","أموال الملاك لم تُكتسب من العملاء."],"aud":["Was the capital really paid in? Trace it to the bank.","هل دُفع رأس المال فعلًا؟ تتبعه إلى البنك."]},
+{"t":"mc","vars":{"x":[50000,200000,10000]},"q":["Sidra pays a dividend of SAR {x}. It is:","دفعت السدرة توزيعات أرباح {x} ريال. هي:"],"o":[["A reduction of equity, not an expense","تخفيض لحقوق الملكية وليست مصروفًا"],["An expense","مصروف"],["A liability that stays","التزام يبقى قائمًا"]],"why":["Dividends share out profit. They do not help earn it.","التوزيعات تقسيم للربح وليست تكلفة لتحقيقه."],"ref":"IAS 32.35"},
+{"t":"mc","q":["A shareholder lends Sidra money that must be repaid. This is:","أقرض أحد المساهمين السدرة مبلغًا واجب السداد. هذا:"],"o":[["A liability","التزام"],["Share capital","رأس مال"],["Revenue","إيراد"]],"why":["What matters is the duty to repay, not who lent it.","العبرة بواجب السداد لا بهوية المُقرض."],"ref":"IAS 32.16","aud":["Related party loan: is it disclosed?","قرض من طرف ذي علاقة: هل أُفصح عنه؟"]}
+]},
+{"id":"equity-move","variants":[
+{"t":"num","vars":{"o":[300000,600000,10000],"p":[50000,150000,5000],"d":[10000,40000,5000]},"q":["Equity starts at SAR {o}. Profit is {p}, dividends are {d}, no new capital. Closing equity?","حقوق الملكية أول الفترة {o} ريال. الربح {p} والتوزيعات {d} ولا رأس مال جديد. كم رصيدها آخر الفترة؟"],"a":"o+p-d","why":["Opening + profit − dividends: {o} + {p} − {d} = {o+p-d}.","الرصيد الافتتاحي + الربح − التوزيعات: {o} + {p} − {d} = {o+p-d}."]},
+{"t":"num","vars":{"o":[300000,600000,10000],"c":[50000,200000,10000],"l":[10000,80000,5000]},"q":["Equity starts at SAR {o}. Owners add {c}. The year makes a loss of {l}. Closing equity?","حقوق الملكية أول الفترة {o} ريال. أضاف الملاك {c} وحققت السنة خسارة {l}. كم رصيدها آخر الفترة؟"],"a":"o+c-l","why":["Opening + new capital − loss: {o} + {c} − {l} = {o+c-l}.","الرصيد الافتتاحي + رأس المال الجديد − الخسارة: {o} + {c} − {l} = {o+c-l}."]}
+]}
+]},
+{"day":5,"week":1,"id":"d05","title":["Revenue and expenses","الإيرادات والمصروفات"],
+"analogy":["Revenue fills the tank and expenses burn the fuel. What stays is profit, and it goes into equity.","الإيرادات تملأ الخزان والمصروفات تستهلك الوقود، وما يبقى هو الربح ويذهب إلى حقوق الملكية."],
+"rule":["Revenue raises equity by earning from customers. Expenses reduce equity by using resources.","الإيراد يزيد حقوق الملكية بالاكتساب من العملاء، والمصروف ينقصها باستهلاك الموارد."],
+"example":["Sidra installs a system for SAR 30,000 cash and pays technicians SAR 12,000. Profit is SAR 18,000.","ركّبت السدرة نظامًا بمبلغ 30,000 ريال نقدًا ودفعت للفنيين 12,000 ريال. الربح 18,000 ريال."],
+"ref":"Conceptual Framework 4.68–4.69; IFRS 15.31",
+"skills":[
+{"id":"rev-exp-id","variants":[
+{"t":"mc","q":["Which one is revenue?","أي مما يلي إيراد؟"],"o":[["Fee earned for an installation done, not yet collected","أتعاب تركيب منفذ ولم تُحصل بعد"],["A bank loan received","قرض بنكي مستلم"],["New capital from owners","رأس مال جديد من الملاك"]],"why":["Revenue comes from performing for a customer, even before cash.","الإيراد ينشأ من الأداء للعميل ولو قبل التحصيل."]},
+{"t":"mc","q":["Which one is an expense of this month?","أي مما يلي مصروف لهذا الشهر؟"],"o":[["Rent for using the shop this month","إيجار استخدام المحل لهذا الشهر"],["Buying a van to use for 5 years","شراء سيارة تُستخدم 5 سنوات"],["Repaying part of a loan","سداد جزء من قرض"]],"why":["This month's benefit is used up. The van still has years of use. Repaying is not a cost.","منفعة الشهر استُهلكت. السيارة ما زالت نافعة لسنوات، وسداد القرض ليس تكلفة."]},
+{"t":"mc","q":["Sidra's fuel for delivery vans, used this week, is:","وقود سيارات التوصيل المستهلك هذا الأسبوع هو:"],"o":[["An expense","مصروف"],["An asset","أصل"],["A reduction of revenue","تخفيض للإيراد"]],"why":["The fuel is consumed. No future benefit remains.","الوقود استُهلك ولا منفعة مستقبلية منه."]}
+]},
+{"id":"profit-calc","variants":[
+{"t":"num","vars":{"r":[200000,400000,5000],"e":[50000,180000,5000],"l":[20000,90000,5000]},"q":["Revenue {r}, expenses {e}, and a new bank loan of {l} received. What is profit?","الإيرادات {r} والمصروفات {e} واستُلم قرض بنكي {l}. كم الربح؟"],"a":"r-e","why":["The loan is not revenue. {r} − {e} = {r-e}.","القرض ليس إيرادًا. {r} − {e} = {r-e}."]},
+{"t":"num","vars":{"r":[200000,400000,5000],"e":[50000,180000,5000],"d":[10000,40000,5000]},"q":["Revenue {r}, operating expenses {e}, dividends paid {d}. What is profit?","الإيرادات {r} ومصروفات التشغيل {e} والتوزيعات المدفوعة {d}. كم الربح؟"],"a":"r-e","why":["Dividends are not an expense. {r} − {e} = {r-e}.","التوزيعات ليست مصروفًا. {r} − {e} = {r-e}."]}
+]}
+]},
+{"day":6,"week":1,"id":"d06","title":["Where does it belong?","أين يُصنَّف؟"],
+"analogy":["In a kitchen, the oven stays and works for years, the flour is for selling as bread, and the gas is used today.","في المطبخ، الفرن يبقى ويعمل سنوات، والدقيق يُباع خبزًا، والغاز يُستهلك اليوم."],
+"rule":["Held for sale: inventory. Used for more than one period: property, plant and equipment. Used up now: expense.","المعد للبيع: مخزون. المستخدم لأكثر من فترة: عقارات وآلات ومعدات. المستهلك الآن: مصروف."],
+"example":["A laptop for a finance employee, above the capitalisation limit, is equipment. The same laptop in an electronics shop is inventory.","حاسب لموظف المالية بقيمة تتجاوز حد الرسملة من المعدات، ونفسه في متجر إلكترونيات مخزون."],
+"ref":"IAS 16.6; IAS 2.6",
+"skills":[
+{"id":"ppe-inv-exp","variants":[
+{"t":"mc","q":["Sidra buys a laptop, above its capitalisation limit, for a finance employee. What is it?","اشترت السدرة حاسبًا محمولًا لموظف في المالية بقيمة تتجاوز حد الرسملة. ما تصنيفه؟"],"o":[["Property, plant and equipment","العقارات، والآلات والمعدات"],["Inventory","مخزون"],["Expense","مصروف"]],"why":["Used in the business for more than one period, not held for sale.","يُستخدم في العمل لأكثر من فترة وليس للبيع."]},
+{"t":"mc","q":["Sidra buys 50 printers to resell to customers. What are they?","اشترت السدرة 50 طابعة لإعادة بيعها للعملاء. ما تصنيفها؟"],"o":[["Inventory","مخزون"],["Property, plant and equipment","العقارات، والآلات والمعدات"],["Expense","مصروف"]],"why":["Held for sale in the ordinary course of business.","محتفظ بها للبيع ضمن النشاط المعتاد."]},
+{"t":"mc","q":["Sidra pays for routine monthly servicing of its van. What is it?","دفعت السدرة تكلفة الصيانة الشهرية الدورية لسيارتها. ما تصنيفها؟"],"o":[["Expense","مصروف"],["Property, plant and equipment","العقارات، والآلات والمعدات"],["Inventory","مخزون"]],"why":["Day-to-day servicing keeps the asset running. It adds no new asset.","الصيانة اليومية تُبقي الأصل عاملًا ولا تضيف أصلًا جديدًا."],"ref":"IAS 16.12","aud":["Watch for repairs hidden in assets to lift profit.","انتبه لمصاريف صيانة تُخفى ضمن الأصول لرفع الربح."]}
+]},
+{"id":"current-noncurrent","variants":[
+{"t":"sort","q":["Sort: current or non-current?","صنّف: متداول أم غير متداول؟"],"b":[["Current","متداول"],["Non-current","غير متداول"]],"i":[["Inventory","المخزون",0],["Land used by the business","أرض تستخدمها المنشأة",1],["Trade receivables due in 60 days","ذمم مدينة تستحق خلال 60 يومًا",0],["Delivery vans","سيارات التوصيل",1]],"why":["Current means turned into cash, used or settled within about 12 months or the operating cycle.","المتداول يتحول إلى نقد أو يُستخدم أو يُسوى خلال 12 شهرًا تقريبًا أو دورة التشغيل."],"ref":"IAS 1.66 (IFRS 18 from 2027)"},
+{"t":"sort","q":["Sort these liabilities.","صنّف هذه الالتزامات."],"b":[["Current","متداول"],["Non-current","غير متداول"]],"i":[["Supplier invoice due next month","فاتورة مورّد تستحق الشهر القادم",0],["Loan repayable in 5 years","قرض يُسدد بعد 5 سنوات",1],["Salaries owed for December","رواتب ديسمبر المستحقة",0],["Loan instalment due within 6 months","قسط قرض يستحق خلال 6 أشهر",0]],"why":["The part due within 12 months is current, even for a long loan.","الجزء المستحق خلال 12 شهرًا متداول ولو كان القرض طويلًا."],"ref":"IAS 1.69 (IFRS 18 from 2027)"},
+{"t":"sort","q":["Sort what Sidra owns.","صنّف ما تملكه السدرة."],"b":[["Current","متداول"],["Non-current","غير متداول"]],"i":[["Cash at bank","النقد في البنك",0],["Office building","مبنى المكتب",1],["Rent prepaid for 3 months","إيجار مدفوع مقدمًا لثلاثة أشهر",0],["Software licence used for 4 years","رخصة برنامج تُستخدم 4 سنوات",1]],"why":["Ask: will it be used or turned into cash within 12 months?","اسأل: هل سيُستخدم أو يتحول إلى نقد خلال 12 شهرًا؟"],"ref":"IAS 1.66 (IFRS 18 from 2027)"}
+]}
+]},
+{"day":7,"week":1,"id":"d07","title":["Week 1 drill","تمرين الأسبوع الأول"],
+"analogy":["A referee decides fast because they know the five kinds of call. You have five kinds of account.","الحكم يقرر بسرعة لأنه يعرف أنواع القرارات. ولديك خمسة أنواع من الحسابات."],
+"rule":["Five types: asset, liability, equity, revenue, expense.","خمسة أنواع: أصل، التزام، حقوق ملكية، إيراد، مصروف."],
+"example":["Cash: asset. Bank loan: liability. Share capital: equity. Sales: revenue. Rent: expense.","النقد: أصل. القرض: التزام. رأس المال: حقوق ملكية. المبيعات: إيراد. الإيجار: مصروف."],
+"ref":"Conceptual Framework chapter 4",
+"skills":[
+{"id":"sort-types","variants":[
+{"t":"sort","q":["Put each account in its type.","ضع كل حساب في نوعه."],"b":[["Asset","أصل"],["Liability","التزام"],["Equity","حقوق ملكية"],["Revenue","إيراد"],["Expense","مصروف"]],"i":[["Trade receivables","الذمم المدينة",0],["Trade payables","الذمم الدائنة",1],["Share capital","رأس المال",2],["Service revenue","إيرادات الخدمات",3],["Salary expense","مصروف الرواتب",4]],"why":["Receivable: owed to you. Payable: you owe.","المدينة: لك. الدائنة: عليك."]},
+{"t":"sort","q":["Put each account in its type.","ضع كل حساب في نوعه."],"b":[["Asset","أصل"],["Liability","التزام"],["Equity","حقوق ملكية"],["Revenue","إيراد"],["Expense","مصروف"]],"i":[["Prepaid insurance","تأمين مدفوع مقدمًا",0],["Unearned revenue","إيرادات غير مكتسبة",1],["Retained earnings","الأرباح المبقاة",2],["Sales","المبيعات",3],["Depreciation expense","مصروف الاستهلاك",4]],"why":["Prepaid is an asset. Unearned is a liability.","المدفوع مقدمًا أصل، وغير المكتسب التزام."]},
+{"t":"sort","q":["Put each account in its type.","ضع كل حساب في نوعه."],"b":[["Asset","أصل"],["Liability","التزام"],["Equity","حقوق ملكية"],["Revenue","إيراد"],["Expense","مصروف"]],"i":[["Inventory","المخزون",0],["Accrued salaries","رواتب مستحقة",1],["Dividends","توزيعات الأرباح",2],["Commission earned","عمولة مكتسبة",3],["Utilities","مصروف المرافق",4]],"why":["Dividends reduce equity. They are not an expense.","التوزيعات تنقص حقوق الملكية وليست مصروفًا."]}
+]},
+{"id":"match-basic","variants":[
+{"t":"match","q":["Match each term with its Arabic.","طابق كل مصطلح مع مقابله العربي."],"p":[["Asset","الأصل"],["Liability","الالتزام"],["Equity","حقوق الملكية"],["Revenue","الإيرادات"]]},
+{"t":"match","q":["Match each term with its Arabic.","طابق كل مصطلح مع مقابله العربي."],"p":[["Inventory","المخزون"],["Trade receivables","الذمم المدينة"],["Trade payables","الذمم الدائنة"],["Expense","المصروف"]]},
+{"t":"match","q":["Match each term with its Arabic.","طابق كل مصطلح مع مقابله العربي."],"p":[["Cash","النقد"],["Cash equivalents","معادلات النقد"],["Property, plant and equipment","العقارات، والآلات والمعدات"],["Profit or loss","الربح أو الخسارة"]]}
+]}
+]}
+]

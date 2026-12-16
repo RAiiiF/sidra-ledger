@@ -1,0 +1,20 @@
+{
+"title":["Case 1: The profit that came too late","القضية 1: الربح الذي جاء متأخرًا"],
+"story":["Sidra's sales manager earns a bonus if profit beats target. The year closed on 31 December. You have the draft profit and the last entries of the year. Find what is wrong.","يحصل مدير المبيعات في السدرة على مكافأة إذا تجاوز الربح المستهدف. أُقفلت السنة في 31 ديسمبر. أمامك الربح المبدئي وآخر قيود السنة. اكتشف الخلل."],
+"vars":{"p":[900000,1200000,10000],"a":[120000,200000,4000],"r":[24000,60000,1000],"s":[40000,90000,1000],"w":[20000,50000,1000]},
+"books":[
+["Draft profit for the year: {p}","الربح المبدئي للسنة: {p}"],
+["E1 · 31 Dec 23:40 · Debit cash, credit sales {a}. Note: \"customer paid for goods to ship in February\"","قيد 1 · 31 ديسمبر 23:40 · من النقد إلى المبيعات {a}. البيان: «دفع العميل ثمن بضاعة تُشحن في فبراير»"],
+["E2 · 30 Dec · Debit equipment, credit cash {r}. Invoice says \"routine repair of air conditioners\"","قيد 2 · 30 ديسمبر · من المعدات إلى النقد {r}. الفاتورة: «إصلاح دوري للمكيفات»"],
+["E3 · 15 Dec · Debit receivables, credit service revenue {s}. Customer signed completion report","قيد 3 · 15 ديسمبر · من الذمم المدينة إلى إيرادات الخدمات {s}. وقّع العميل تقرير الإنجاز"],
+["E4 · No entry: December commissions of {w}, to be paid 10 January","قيد 4 · لا قيد: عمولات ديسمبر {w} تُدفع في 10 يناير"],
+["E5 · 1 Dec · Debit rent expense, credit cash 9,000 for December rent","قيد 5 · 1 ديسمبر · من مصروف الإيجار إلى النقد 9,000 إيجار ديسمبر"]
+],
+"questions":[
+{"t":"flag","q":["Which items are wrong or missing from the accounts?","أي البنود خاطئة أو ناقصة من الحسابات؟"],"r":[["E1 · advance booked as sales","قيد 1 · دفعة مقدمة سُجلت مبيعات",true],["E2 · repair booked as equipment","قيد 2 · إصلاح سُجل ضمن المعدات",true],["E3 · completed service billed","قيد 3 · خدمة منجزة ومفوترة",false],["E4 · commissions not accrued","قيد 4 · عمولات لم يُثبت استحقاقها",true],["E5 · December rent expensed","قيد 5 · إيجار ديسمبر حُمّل مصروفًا",false]],"why":["E1 is not earned, E2 is an expense, E4 is a missing liability. E3 and E5 are correct.","القيد 1 غير مكتسب، و2 مصروف، و4 التزام مفقود. أما 3 و5 فصحيحان."]},
+{"t":"je","q":["Correct E1.","صحح القيد 1."],"l":[["rev","D","a"],["unearned","C","a"]],"ch":["cash","ar","service"],"why":["The cash is real, but the sale is not yet earned.","النقد حقيقي لكن البيع لم يتحقق بعد."],"ref":"IFRS 15.106"},
+{"t":"je","q":["Record the missing E4 at 31 December (use salary expense for commissions).","أثبت القيد 4 الناقص في 31 ديسمبر (استخدم مصروف الرواتب للعمولات)."],"l":[["salary","D","w"],["accrued","C","w"]],"ch":["cash","prepaid","service"],"why":["The work was done in December.","العمل أُنجز في ديسمبر."]},
+{"t":"num","q":["E2 should be an expense (ignore depreciation). What is the correct profit for the year?","القيد 2 يجب أن يكون مصروفًا (تجاهل الاستهلاك). كم الربح الصحيح للسنة؟"],"a":"p-a-r-w","why":["Draft − advance − repair − commissions: {p} − {a} − {r} − {w} = {p-a-r-w}.","المبدئي − الدفعة المقدمة − الإصلاح − العمولات: {p} − {a} − {r} − {w} = {p-a-r-w}."]},
+{"t":"mc","q":["Profit target was {p-a}. Who benefits, and what do you ask first?","كان مستهدف الربح {p-a}. من المستفيد، وما أول سؤال تطرحه؟"],"o":[["The bonus holder: who entered E1 at 23:40 and could they override controls?","صاحب المكافأة: من أدخل القيد 1 الساعة 23:40 وهل تجاوز الضوابط؟"],["The customer: did they get a discount?","العميل: هل حصل على خصم؟"],["The landlord: was rent increased?","المؤجر: هل رُفع الإيجار؟"],["Nobody: these are normal entries","لا أحد: قيود عادية"]],"why":["Late manual entries that serve a bonus are a fraud risk.","القيود اليدوية المتأخرة التي تخدم المكافأة خطر احتيال."]}
+]
+}

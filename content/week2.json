@@ -1,0 +1,121 @@
+[
+{"day":8,"week":2,"id":"d08","title":["Debit and credit","المدين والدائن"],
+"analogy":["Debit and credit are just left and right, like two sides of a road. They do not mean good or bad.","المدين والدائن مجرد يمين ويسار، مثل جانبي الطريق. لا يعنيان جيدًا أو سيئًا."],
+"rule":["Debit raises assets and expenses. Credit raises liabilities, equity and revenue. The other side lowers them.","المدين يزيد الأصول والمصروفات. الدائن يزيد الالتزامات وحقوق الملكية والإيرادات. والطرف المقابل ينقصها."],
+"example":["Cash comes in: debit cash. A loan is taken: credit the loan.","يدخل نقد: اجعل النقد مدينًا. يؤخذ قرض: اجعل القرض دائنًا."],
+"ref":"Double-entry practice (not set by an IFRS standard)",
+"skills":[
+{"id":"normal-side","variants":[
+{"t":"sort","q":["Which side INCREASES each account?","أي طرف يزيد كل حساب؟"],"b":[["Debit","مدين"],["Credit","دائن"]],"i":[["Cash","النقد",0],["Bank loan","قرض بنكي",1],["Rent expense","مصروف الإيجار",0],["Sales revenue","إيرادات المبيعات",1]],"why":["Assets and expenses: debit. Liabilities and revenue: credit.","الأصول والمصروفات: مدين. الالتزامات والإيرادات: دائن."]},
+{"t":"sort","q":["Which side INCREASES each account?","أي طرف يزيد كل حساب؟"],"b":[["Debit","مدين"],["Credit","دائن"]],"i":[["Share capital","رأس المال",1],["Inventory","المخزون",0],["Trade payables","الذمم الدائنة",1],["Salary expense","مصروف الرواتب",0]],"why":["Claims on the company grow on the credit side.","الحقوق على المنشأة تزيد في الطرف الدائن."]},
+{"t":"sort","q":["Which side DECREASES each account?","أي طرف ينقص كل حساب؟"],"b":[["Debit","مدين"],["Credit","دائن"]],"i":[["Cash","النقد",1],["Trade payables","الذمم الدائنة",0],["Equipment","المعدات",1],["Bank loan","قرض بنكي",0]],"why":["The decrease is the opposite of the side that increases.","النقص عكس الطرف الذي يزيد."]}
+]},
+{"id":"dc-statement","variants":[
+{"t":"mc","q":["Sidra pays an electricity bill it had not recorded before. The entry is:","سددت السدرة فاتورة كهرباء لم تُسجل من قبل. القيد:"],"o":[["Debit utilities expense, credit cash","من حـ/ مصروف المرافق إلى حـ/ النقد"],["Debit cash, credit utilities expense","من حـ/ النقد إلى حـ/ مصروف المرافق"],["Debit utilities expense, credit sales","من حـ/ مصروف المرافق إلى حـ/ المبيعات"]],"why":["Expense rises (debit). Cash falls (credit). The bill was not recorded before.","يزيد المصروف (مدين) وينقص النقد (دائن). لم تُسجل الفاتورة من قبل."]},
+{"t":"mc","q":["A credit to cash means:","جعل النقد دائنًا يعني:"],"o":[["Cash went out","خرج نقد"],["Cash came in","دخل نقد"],["Cash earned interest","حقق النقد فائدة"]],"why":["Cash is an asset. Assets fall on the credit side. A bank statement uses the bank's view, so it looks reversed.","النقد أصل، والأصل ينقص بالطرف الدائن. كشف البنك يعرض من زاوية البنك فيبدو معكوسًا."]},
+{"t":"mc","q":["In every journal entry:","في كل قيد يومية:"],"o":[["Total debits equal total credits","مجموع المدين يساوي مجموع الدائن"],["There are exactly two lines","هناك سطران فقط"],["One asset must change","لا بد أن يتغير أصل"]],"why":["An entry can have many lines, but the two sides must match.","قد يحتوي القيد على أسطر كثيرة لكن الطرفين يتساويان."]}
+]}
+]},
+{"day":9,"week":2,"id":"d09","title":["Cash transactions","العمليات النقدية"],
+"analogy":["Every journal entry tells a short story: what did we get, and what did it come from?","كل قيد يومية قصة قصيرة: ماذا أخذنا؟ ومن أين جاء؟"],
+"rule":["Step 1: name the accounts. Step 2: which rises or falls? Step 3: debit or credit.","الخطوة 1: حدد الحسابات. 2: أيها يزيد أو ينقص؟ 3: مدين أم دائن."],
+"example":["Sidra buys equipment for cash, SAR 15,000: debit equipment, credit cash.","اشترت السدرة معدات نقدًا بمبلغ 15,000: من حـ/ المعدات إلى حـ/ النقد."],
+"ref":"Double-entry practice",
+"skills":[
+{"id":"je-cash-buy","variants":[
+{"t":"je","vars":{"x":[5000,40000,500]},"q":["Sidra buys equipment and pays SAR {x} cash.","اشترت السدرة معدات ودفعت {x} ريال نقدًا."],"l":[["equip","D","x"],["cash","C","x"]],"ch":["salary","ap","rev"],"why":["Equipment in (debit), cash out (credit).","دخلت المعدات (مدين) وخرج النقد (دائن)."]},
+{"t":"je","vars":{"x":[2000,30000,500]},"q":["Sidra pays SAR {x} rent for this month in cash.","دفعت السدرة {x} ريال إيجار هذا الشهر نقدًا."],"l":[["rent","D","x"],["cash","C","x"]],"ch":["prepaid","ap","equip"],"why":["This month is used up, so it is an expense.","الشهر استُهلك، فهو مصروف."]},
+{"t":"je","vars":{"x":[3000,25000,500]},"q":["Sidra buys goods for resale and pays SAR {x} cash.","اشترت السدرة بضاعة لإعادة بيعها ودفعت {x} ريال نقدًا."],"l":[["inv","D","x"],["cash","C","x"]],"ch":["equip","supexp","rev"],"why":["Goods for sale are inventory until sold.","البضاعة المعدة للبيع مخزون حتى تُباع."],"ref":"IAS 2.6"}
+]},
+{"id":"je-cash-earn","variants":[
+{"t":"je","vars":{"x":[4000,50000,500]},"q":["Sidra completes an installation and receives SAR {x} cash.","أنجزت السدرة تركيبًا واستلمت {x} ريال نقدًا."],"l":[["cash","D","x"],["service","C","x"]],"ch":["ar","unearned","capital"],"why":["Cash in (debit). Service earned (credit revenue).","دخل نقد (مدين) واكتُسبت الخدمة (دائن إيراد)."],"ref":"IFRS 15.31"},
+{"t":"je","vars":{"x":[1000,20000,500]},"q":["Sidra pays technicians SAR {x} for work done this month.","دفعت السدرة للفنيين {x} ريال عن عمل هذا الشهر."],"l":[["salary","D","x"],["cash","C","x"]],"ch":["accrued","prepaid","service"],"why":["The work was used now: salary expense.","العمل استُفيد منه الآن: مصروف رواتب."]},
+{"t":"je","vars":{"x":[1000,9000,250]},"q":["Sidra pays SAR {x} for this month's water and power.","دفعت السدرة {x} ريال للماء والكهرباء لهذا الشهر."],"l":[["utilities","D","x"],["cash","C","x"]],"ch":["ap","prepaid","equip"],"why":["Utilities used: expense up, cash down.","استُهلكت المرافق: يزيد المصروف وينقص النقد."]}
+]}
+]},
+{"day":10,"week":2,"id":"d10","title":["Buying and selling on credit","الشراء والبيع بالآجل"],
+"analogy":["A coffee on your tab: you have it now, the café records that you owe it.","قهوة على الحساب: أخذتها الآن، والمقهى يسجل أنك مدين له."],
+"rule":["Credit sale: debit receivables. Credit purchase: credit payables. Cash moves later.","البيع الآجل: الذمم المدينة مدينة. الشراء الآجل: الذمم الدائنة دائنة. النقد يتحرك لاحقًا."],
+"example":["Sidra serves a customer for SAR 100,000 on credit: debit receivables, credit service revenue.","قدمت السدرة خدمة بالآجل بمبلغ 100,000: من حـ/ الذمم المدينة إلى حـ/ إيرادات الخدمات."],
+"ref":"IFRS 15.31, 15.108",
+"skills":[
+{"id":"je-credit","variants":[
+{"t":"je","vars":{"x":[20000,100000,1000]},"q":["In December Sidra delivers a service of SAR {x} on credit.","في ديسمبر قدمت السدرة خدمة بمبلغ {x} ريال بالآجل."],"l":[["ar","D","x"],["service","C","x"]],"ch":["cash","unearned","ap"],"why":["Revenue and receivables rise. Cash does not change.","تزيد الإيرادات والذمم المدينة ولا يتغير النقد."],"aud":["What proves the service was delivered?","ما الدليل على تنفيذ الخدمة؟"]},
+{"t":"je","vars":{"x":[5000,60000,1000]},"q":["Sidra buys goods for resale, SAR {x}, to be paid in 60 days.","اشترت السدرة بضاعة لإعادة البيع بمبلغ {x} ريال تُسدد بعد 60 يومًا."],"l":[["inv","D","x"],["ap","C","x"]],"ch":["cash","equip","supexp"],"why":["Goods arrive; the debt to the supplier rises.","تصل البضاعة ويزيد الدين للمورّد."]},
+{"t":"je","vars":{"x":[8000,50000,1000]},"q":["Sidra buys a van-mounted lift (equipment) for SAR {x} on credit.","اشترت السدرة رافعة (من المعدات) بمبلغ {x} ريال بالآجل."],"l":[["equip","D","x"],["ap","C","x"]],"ch":["cash","inv","rent"],"why":["An asset is received before paying.","استُلم الأصل قبل السداد."]}
+]},
+{"id":"je-settle","variants":[
+{"t":"je","vars":{"x":[10000,80000,1000]},"q":["In February a customer pays SAR {x} owed from December.","في فبراير سدد عميل {x} ريال مستحقة من ديسمبر."],"l":[["cash","D","x"],["ar","C","x"]],"ch":["service","rev","unearned"],"why":["No new revenue. It was recorded when earned.","لا إيراد جديد؛ فقد سُجل عند اكتسابه."]},
+{"t":"je","vars":{"x":[5000,40000,1000]},"q":["Sidra pays a supplier SAR {x} that it owed.","سددت السدرة لمورّد {x} ريال كانت مستحقة."],"l":[["ap","D","x"],["cash","C","x"]],"ch":["inv","supexp","accrued"],"why":["The debt falls (debit) and cash falls (credit).","ينقص الدين (مدين) وينقص النقد (دائن)."]},
+{"t":"je","vars":{"p":[2000,20000,1000],"r":[25000,60000,1000]},"q":["Sidra invoices a service of SAR {r}. The customer pays {p} now and the rest later.","أصدرت السدرة فاتورة خدمة بمبلغ {r} ريال، دفع العميل منها {p} الآن والباقي لاحقًا."],"l":[["cash","D","p"],["ar","D","r-p"],["service","C","r"]],"ch":["unearned","ap"],"why":["Full revenue {r}: {p} in cash and {r-p} still owed.","الإيراد كامل {r}: منه {p} نقدًا و{r-p} مستحق."]}
+]}
+]},
+{"day":11,"week":2,"id":"d11","title":["Owners and lenders","الملاك والمقرضون"],
+"analogy":["Lenders are tenants of your wallet for a fee; owners are partners in it. Neither one is a customer.","المقرضون أموالهم مؤقتة مقابل تكلفة، والملاك شركاء. ولا أحد منهما عميل."],
+"rule":["Capital and loans are not revenue. Dividends and loan repayments are not expenses.","رأس المال والقروض ليست إيرادات. والتوزيعات وسداد القروض ليست مصروفات."],
+"example":["Loan received: debit cash, credit bank loan.","استلام قرض: من حـ/ النقد إلى حـ/ القرض."],
+"ref":"Conceptual Framework 4.68–4.69; IAS 32.35",
+"skills":[
+{"id":"je-finance","variants":[
+{"t":"je","vars":{"x":[50000,500000,10000]},"q":["The owners invest SAR {x} cash as share capital.","استثمر الملاك {x} ريال نقدًا كرأس مال."],"l":[["cash","D","x"],["capital","C","x"]],"ch":["rev","loan","retained"],"why":["Money from owners goes to equity.","أموال الملاك تذهب إلى حقوق الملكية."]},
+{"t":"je","vars":{"x":[50000,300000,10000]},"q":["Sidra receives a bank loan of SAR {x}.","استلمت السدرة قرضًا بنكيًا بمبلغ {x} ريال."],"l":[["cash","D","x"],["loan","C","x"]],"ch":["rev","capital","ap"],"why":["Cash up, debt up. No revenue.","يزيد النقد ويزيد الدين دون إيراد."]},
+{"t":"je","vars":{"x":[10000,90000,5000]},"q":["Sidra repays SAR {x} of the loan principal.","سددت السدرة {x} ريال من أصل القرض."],"l":[["loan","D","x"],["cash","C","x"]],"ch":["rent","ap","retained"],"why":["Repaying principal lowers the debt. It is not an expense.","سداد أصل القرض ينقص الدين وليس مصروفًا."]}
+]},
+{"id":"je-dividend","variants":[
+{"t":"je","vars":{"x":[10000,100000,5000]},"q":["Sidra declares and immediately pays a cash dividend of SAR {x}.","أعلنت السدرة توزيعات نقدية {x} ريال ودفعتها فورًا."],"l":[["dividends","D","x"],["cash","C","x"]],"ch":["salary","rent","capital"],"why":["Debit dividends (reduces equity), credit cash.","من حـ/ التوزيعات (تنقص حقوق الملكية) إلى حـ/ النقد."],"ref":"IAS 32.35","unsure":["Many companies debit retained earnings directly. Both reduce equity.","كثير من الشركات تخصمها مباشرة من الأرباح المبقاة، وكلاهما ينقص حقوق الملكية."]},
+{"t":"mc","q":["Which entry is WRONG?","أي قيد خاطئ؟"],"o":[["Loan received: credit sales revenue","استلام قرض: جعل إيرادات المبيعات دائنة"],["Capital received: credit share capital","استلام رأس مال: جعل رأس المال دائنًا"],["Loan repaid: debit bank loan","سداد قرض: جعل القرض مدينًا"]],"why":["A loan booked as sales inflates revenue. A classic fraud.","تسجيل القرض مبيعات يضخم الإيراد، وهو احتيال معروف."]},
+{"t":"mc","q":["Loan interest for the month is paid. You debit:","دُفعت فائدة القرض عن الشهر. تجعل مدينًا:"],"o":[["Finance cost (an expense)","تكلفة التمويل (مصروف)"],["The bank loan","القرض البنكي"],["Share capital","رأس المال"]],"why":["Interest is the price of using money this month. Only principal reduces the loan.","الفائدة ثمن استخدام المال هذا الشهر، وأصل الدين فقط ينقص القرض."],"ref":"IAS 23.8"}
+]}
+]},
+{"day":12,"week":2,"id":"d12","title":["Posting to the ledger","الترحيل إلى دفتر الأستاذ"],
+"analogy":["The journal is a diary in date order. The ledger is the same events filed into one folder per account.","اليومية مفكرة بترتيب التاريخ، والأستاذ هو الأحداث نفسها موزعة على ملف لكل حساب."],
+"rule":["Copy each debit and credit to its account. Balance = bigger side minus smaller side.","رحّل كل مدين ودائن إلى حسابه. الرصيد = الطرف الأكبر ناقص الأصغر."],
+"example":["Cash account: debits 80,000, credits 30,000. Balance 50,000 debit.","حساب النقد: مدين 80,000 ودائن 30,000. الرصيد 50,000 مدين."],
+"ref":"Bookkeeping practice",
+"skills":[
+{"id":"ledger-balance","variants":[
+{"t":"num","vars":{"o":[20000,60000,1000],"i":[30000,90000,1000],"p":[5000,40000,1000]},"q":["Cash opens at {o} debit. Receipts {i}, payments {p}. Closing debit balance?","رصيد النقد الافتتاحي {o} مدين. المقبوضات {i} والمدفوعات {p}. كم الرصيد المدين الختامي؟"],"a":"o+i-p","why":["Opening + receipts − payments: {o} + {i} − {p} = {o+i-p}.","الافتتاحي + المقبوضات − المدفوعات: {o} + {i} − {p} = {o+i-p}."]},
+{"t":"num","vars":{"o":[30000,80000,1000],"b":[20000,90000,1000],"p":[5000,25000,1000]},"q":["Payables open at {o} credit. Credit purchases {b}, payments to suppliers {p}. Closing credit balance?","رصيد الذمم الدائنة الافتتاحي {o} دائن. مشتريات آجلة {b} وسداد للموردين {p}. كم الرصيد الدائن الختامي؟"],"a":"o+b-p","why":["Purchases add on the credit side, payments reduce it: {o+b-p}.","المشتريات تزيد الدائن والسداد ينقصه: {o+b-p}."]},
+{"t":"num","vars":{"o":[30000,80000,1000],"s":[40000,90000,1000],"c":[10000,29000,1000]},"q":["Receivables open at {o}. Credit sales {s}, collections {c}. Closing balance?","رصيد الذمم المدينة الافتتاحي {o}. مبيعات آجلة {s} وتحصيلات {c}. كم الرصيد الختامي؟"],"a":"o+s-c","why":["Opening + credit sales − collections: {o} + {s} − {c} = {o+s-c}.","الافتتاحي + المبيعات الآجلة − التحصيلات: {o} + {s} − {c} = {o+s-c}."],"aud":["Agree the balance to customer confirmations.","طابق الرصيد مع مصادقات العملاء."]}
+]},
+{"id":"ledger-read","variants":[
+{"t":"mc","q":["An entry debits equipment and credits payables. In the ledger, payables shows:","قيد يجعل المعدات مدينة والذمم الدائنة دائنة. في الأستاذ يظهر حساب الذمم الدائنة:"],"o":[["An amount on the credit side","مبلغ في الطرف الدائن"],["An amount on the debit side","مبلغ في الطرف المدين"],["Nothing until paid","لا شيء حتى السداد"]],"why":["Posting keeps the same side as the journal.","الترحيل يحافظ على الطرف نفسه كما في اليومية."]},
+{"t":"mc","q":["A liability account normally has:","حساب الالتزام رصيده الطبيعي:"],"o":[["A credit balance","دائن"],["A debit balance","مدين"],["No balance","لا رصيد له"]],"why":["It grows on the credit side.","يزيد في الطرف الدائن."]},
+{"t":"mc","q":["The cash account in the ledger shows a credit balance. This most likely means:","ظهر حساب النقد في الأستاذ برصيد دائن. الأرجح أن ذلك يعني:"],"o":[["An overdraft or an error: check it","سحب على المكشوف أو خطأ: تحقق منه"],["Very high cash","نقد كثير جدًا"],["Normal","أمر طبيعي"]],"why":["You cannot hold less than zero cash. An overdraft is a liability.","لا يمكن أن يقل النقد الموجود عن صفر، والسحب على المكشوف التزام."]}
+]}
+]},
+{"day":13,"week":2,"id":"d13","title":["The trial balance","ميزان المراجعة"],
+"analogy":["It is a scale: put all debit balances on one pan and all credits on the other. They must level.","هو ميزان: ضع الأرصدة المدينة في كفة والدائنة في أخرى، ويجب أن تتعادلا."],
+"rule":["List every ledger balance. Total debits must equal total credits.","اسرد كل أرصدة الأستاذ. مجموع المدين يجب أن يساوي مجموع الدائن."],
+"example":["Cash 50, equipment 30 (debit). Payables 20, capital 60 (credit). Both sides 80.","النقد 50 والمعدات 30 (مدين). الذمم الدائنة 20 ورأس المال 60 (دائن). الطرفان 80."],
+"ref":"Bookkeeping practice",
+"skills":[
+{"id":"tb-total","variants":[
+{"t":"num","vars":{"c":[20000,60000,1000],"e":[30000,80000,1000],"r":[10000,40000,1000],"p":[5000,30000,1000],"k":[60000,90000,1000]},"q":["Balances: cash {c}, equipment {e}, rent expense {r}, payables {p}, capital {k}. What is the DEBIT total?","الأرصدة: النقد {c}، المعدات {e}، مصروف الإيجار {r}، الذمم الدائنة {p}، رأس المال {k}. كم مجموع المدين؟"],"a":"c+e+r","why":["Assets and expenses: {c} + {e} + {r} = {c+e+r}.","الأصول والمصروفات: {c} + {e} + {r} = {c+e+r}."]},
+{"t":"num","vars":{"p":[10000,40000,1000],"l":[20000,60000,1000],"k":[50000,90000,1000],"s":[30000,70000,1000],"w":[5000,20000,1000]},"q":["Balances: payables {p}, loan {l}, capital {k}, sales {s}, salaries {w}. What is the CREDIT total?","الأرصدة: الذمم الدائنة {p}، القرض {l}، رأس المال {k}، المبيعات {s}، الرواتب {w}. كم مجموع الدائن؟"],"a":"p+l+k+s","why":["Salaries are a debit. Credits: {p+l+k+s}.","الرواتب مدينة. الدائن: {p+l+k+s}."]},
+{"t":"num","vars":{"c":[30000,60000,1000],"i":[20000,50000,1000],"w":[5000,20000,1000],"p":[5000,25000,1000]},"q":["Debits: cash {c}, inventory {i}, salaries {w}. Credits: payables {p} and capital only. What is capital?","المدين: النقد {c}، المخزون {i}، الرواتب {w}. الدائن: الذمم الدائنة {p} ورأس المال فقط. كم رأس المال؟"],"a":"c+i+w-p","why":["Sides must match: {c+i+w} − {p} = {c+i+w-p}.","الطرفان متساويان: {c+i+w} − {p} = {c+i+w-p}."]}
+]},
+{"id":"tb-side","variants":[
+{"t":"sort","q":["Which column of the trial balance?","في أي عمود من ميزان المراجعة؟"],"b":[["Debit","مدين"],["Credit","دائن"]],"i":[["Inventory","المخزون",0],["Accrued expenses","مصروفات مستحقة",1],["Dividends","توزيعات الأرباح",0],["Retained earnings","الأرباح المبقاة",1]],"why":["Dividends reduce equity, so they sit in debit.","التوزيعات تنقص حقوق الملكية فتظهر مدينة."]},
+{"t":"sort","q":["Which column of the trial balance?","في أي عمود من ميزان المراجعة؟"],"b":[["Debit","مدين"],["Credit","دائن"]],"i":[["Prepaid expenses","مصروفات مدفوعة مقدمًا",0],["Unearned revenue","إيرادات غير مكتسبة",1],["Trade receivables","الذمم المدينة",0],["Accumulated depreciation","مجمع الاستهلاك",1]],"why":["Accumulated depreciation is a contra asset: credit.","مجمع الاستهلاك حساب مقابل للأصل: دائن."]},
+{"t":"mc","q":["A trial balance does not level. The difference is SAR 900. Which could explain it?","ميزان المراجعة غير متوازن بفرق 900 ريال. ما التفسير المحتمل؟"],"o":[["1,000 was posted as 100 on one side","رُحّل 1,000 على أنه 100 في أحد الطرفين"],["A whole entry was left out","أُغفل قيد كامل"],["An entry was posted to the wrong asset account","رُحّل القيد إلى حساب أصل خاطئ"]],"why":["Only a one-sided mistake breaks the balance: 1,000 − 100 = 900.","الخطأ في طرف واحد فقط يخل بالتوازن: 1,000 − 100 = 900."]}
+]}
+]},
+{"day":14,"week":2,"id":"d14","title":["What a trial balance misses","ما لا يكشفه ميزان المراجعة"],
+"analogy":["A balanced scale proves equal weight, not that you weighed the right things.","توازن الكفتين يثبت تساوي الوزن، لا أنك وزنت الأشياء الصحيحة."],
+"rule":["It misses omitted entries, duplicates, wrong accounts, wrong amounts on both sides and reversed entries.","لا يكشف القيود المغفلة أو المكررة أو الحساب الخاطئ أو المبلغ الخاطئ في الطرفين أو القيد المعكوس."],
+"example":["A repair booked as equipment still balances, but profit is overstated.","صيانة سُجلت ضمن المعدات: الميزان متوازن لكن الربح مضخم."],
+"ref":"Audit practice",
+"skills":[
+{"id":"tb-misses","variants":[
+{"t":"mc","q":["Which error will the trial balance NOT catch?","أي خطأ لا يكشفه ميزان المراجعة؟"],"o":[["A sale recorded twice","تسجيل عملية بيع مرتين"],["A debit posted with no credit","ترحيل مدين دون دائن"],["A column added wrongly","خطأ في جمع أحد العمودين"]],"why":["A duplicate doubles both sides, so it still balances.","التكرار يضاعف الطرفين فيبقى التوازن."],"aud":["Test for duplicate invoice numbers.","اختبر تكرار أرقام الفواتير."]},
+{"t":"mc","q":["A SAR 70,000 machine was debited to repairs expense. The trial balance:","آلة بمبلغ 70,000 قُيدت في مصروف الصيانة. ميزان المراجعة:"],"o":[["Still balances; profit is understated","يبقى متوازنًا والربح أقل من حقيقته"],["Does not balance","لا يتوازن"],["Still balances; profit is overstated","يبقى متوازنًا والربح أكبر من حقيقته"]],"why":["Right amount, wrong account. Expense is too high.","المبلغ صحيح والحساب خاطئ، فالمصروف أعلى مما يجب."]},
+{"t":"mc","q":["An entry was fully reversed: debit sales, credit receivables, for a real new sale. The trial balance:","عُكس قيد بيع حقيقي جديد: من المبيعات إلى الذمم المدينة. ميزان المراجعة:"],"o":[["Still balances","يبقى متوازنًا"],["Is out by the amount","يختل بقيمة المبلغ"],["Is out by double the amount","يختل بضعف المبلغ"]],"why":["Debits still equal credits, though both accounts are wrong.","المدين ما زال يساوي الدائن رغم خطأ الحسابين."]}
+]},
+{"id":"tb-flag","variants":[
+{"t":"flag","q":["Tap the suspicious balances in this trial balance.","اضغط على الأرصدة المريبة في ميزان المراجعة."],"r":[["Cash: credit 40,000","النقد: دائن 40,000",true],["Equipment: debit 90,000","المعدات: مدين 90,000",false],["Sales: debit 15,000","المبيعات: مدين 15,000",true],["Capital: credit 100,000","رأس المال: دائن 100,000",false]],"why":["Cash should be debit and sales credit.","النقد طبيعته مدين والمبيعات دائنة."]},
+{"t":"flag","q":["Tap the suspicious balances.","اضغط على الأرصدة المريبة."],"r":[["Inventory: credit 8,000","المخزون: دائن 8,000",true],["Payables: credit 22,000","الذمم الدائنة: دائن 22,000",false],["Salary expense: credit 9,000","مصروف الرواتب: دائن 9,000",true],["Rent expense: debit 6,000","مصروف الإيجار: مدين 6,000",false]],"why":["Inventory cannot be below zero. Expenses are debits.","المخزون لا يقل عن صفر، والمصروفات مدينة."]},
+{"t":"flag","q":["Tap the suspicious balances.","اضغط على الأرصدة المريبة."],"r":[["Suspense account: debit 250,000","حساب معلّق: مدين 250,000",true],["Loan: credit 300,000","القرض: دائن 300,000",false],["Receivables: credit 30,000","الذمم المدينة: دائن 30,000",true],["Vehicles: debit 120,000","السيارات: مدين 120,000",false]],"why":["A large suspense balance hides unexplained items. Receivables are normally debit.","الحساب المعلق الكبير يخفي بنودًا غير مفسرة، والذمم المدينة مدينة عادةً."],"aud":["Ask for a line-by-line list of the suspense account.","اطلب تحليل الحساب المعلق سطرًا سطرًا."]}
+]}
+]}
+]

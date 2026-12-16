@@ -1,0 +1,121 @@
+[
+{"day":15,"week":3,"id":"d15","title":["The accrual basis","أساس الاستحقاق"],
+"analogy":["A match report records goals when they are scored, not when the players get their bonus.","تقرير المباراة يسجل الأهداف وقت تسجيلها، لا وقت صرف المكافآت."],
+"rule":["Record income when earned and expenses when incurred, whenever cash moves.","سجّل الدخل عند اكتسابه والمصروف عند تكبده، مهما كان وقت حركة النقد."],
+"example":["Service delivered in December, paid in February: December revenue.","خدمة نُفذت في ديسمبر ودُفعت في فبراير: إيراد ديسمبر."],
+"ref":"IAS 1.27 (moved to IAS 8 with IFRS 18 from 2027)",
+"skills":[
+{"id":"accrual-when","variants":[
+{"t":"mc","vars":{"x":[20000,100000,5000]},"q":["In December Sidra delivers a SAR {x} service on credit. The customer pays in February. What changes in December?","في ديسمبر قدمت السدرة خدمة بمبلغ {x} ريال بالآجل، والعميل يسدد في فبراير. ما الذي يتغير في ديسمبر؟"],"o":[["Revenue and receivables rise; cash does not change","تزيد الإيرادات والذمم المدينة ولا يتغير النقد"],["Cash and revenue rise","يزيد النقد والإيرادات"],["Nothing until February","لا شيء حتى فبراير"]],"why":["The service is delivered, so revenue is earned.","الخدمة نُفذت فالإيراد اكتُسب."],"aud":["What proves the service was delivered?","ما الدليل على تنفيذ الخدمة؟"]},
+{"t":"num","vars":{"s":[40000,90000,5000],"c":[10000,35000,5000],"a":[10000,30000,5000]},"q":["This month: services delivered {s}, of which {c} collected. A {a} advance received for next month. Revenue this month?","هذا الشهر: خدمات منفذة {s} حُصّل منها {c}، واستُلمت دفعة مقدمة {a} عن الشهر القادم. كم إيراد الشهر؟"],"a":"s","why":["Only what was delivered: {s}. The advance waits.","ما نُفذ فقط: {s}. الدفعة المقدمة تنتظر."]},
+{"t":"num","vars":{"p":[21000,60000,3000],"u":[3000,12000,1000]},"q":["This month Sidra paid {p} for 3 months' rent in advance and used {u} of electricity it has not paid. Total expense this month?","دفعت السدرة هذا الشهر {p} إيجار 3 أشهر مقدمًا، واستهلكت كهرباء بقيمة {u} لم تسددها. كم مصروف الشهر الإجمالي؟"],"a":"p/3+u","why":["One month of rent {p/3} plus electricity {u} = {p/3+u}.","إيجار شهر {p/3} زائد الكهرباء {u} = {p/3+u}."]}
+]},
+{"id":"cash-vs-accrual","variants":[
+{"t":"mc","q":["Profit is high but cash is falling. Which can explain it?","الربح مرتفع والنقد يتناقص. ما التفسير المحتمل؟"],"o":[["Large credit sales not yet collected","مبيعات آجلة كبيرة لم تُحصل"],["Customers paying in advance","دفع العملاء مقدمًا"],["Suppliers giving longer credit","منح الموردين مهلة أطول"]],"why":["Profit counts the sale; cash waits for collection.","الربح يحتسب البيع، والنقد ينتظر التحصيل."],"aud":["Ask for an ageing of receivables.","اطلب تحليل أعمار الذمم."]},
+{"t":"mc","q":["Under the accrual basis, a salary for December paid on 3 January belongs to:","وفق أساس الاستحقاق، راتب ديسمبر المدفوع في 3 يناير يخص:"],"o":[["December","ديسمبر"],["January","يناير"],["Half each","مناصفة"]],"why":["The work was done in December.","العمل أُنجز في ديسمبر."]},
+{"t":"mc","q":["A manager holds December supplier invoices and records them in January. December profit is:","أخّر مدير فواتير موردين تخص ديسمبر وسجلها في يناير. ربح ديسمبر:"],"o":[["Overstated","مبالغ فيه"],["Understated","أقل من حقيقته"],["Unaffected","لا يتأثر"]],"why":["Expenses are missing from December. A cut-off problem.","مصروفات ديسمبر مفقودة، وهي مشكلة قطع (فصل الفترات)."],"aud":["Cut-off test: match January invoices to December receipts.","اختبار القطع: طابق فواتير يناير مع استلامات ديسمبر."]}
+]}
+]},
+{"day":16,"week":3,"id":"d16","title":["Accrued expenses","المصروفات المستحقة"],
+"analogy":["You have eaten the meal but the bill has not come. You still owe it.","أكلت الوجبة ولم تصل الفاتورة بعد. أنت مدين بها."],
+"rule":["Used but not yet paid: debit the expense, credit accrued expenses.","استُهلك ولم يُدفع: المصروف مدين والمصروفات المستحقة دائنة."],
+"example":["December salaries SAR 50,000 paid in January: record them in December.","رواتب ديسمبر 50,000 تُدفع في يناير: سجلها في ديسمبر."],
+"ref":"IAS 1.27; IAS 37.11(b)",
+"skills":[
+{"id":"je-accrue-exp","variants":[
+{"t":"je","vars":{"x":[20000,90000,5000]},"q":["At 31 December, salaries of SAR {x} are earned but unpaid.","في 31 ديسمبر، رواتب {x} ريال مستحقة ولم تُدفع."],"l":[["salary","D","x"],["accrued","C","x"]],"ch":["cash","prepaid","ap"],"why":["Expense belongs to December; the debt is still open.","المصروف يخص ديسمبر والدين ما زال قائمًا."]},
+{"t":"je","vars":{"x":[2000,15000,500]},"q":["Electricity used in December, about SAR {x}, has not been billed.","استُهلكت كهرباء في ديسمبر بنحو {x} ريال ولم تصل الفاتورة."],"l":[["utilities","D","x"],["accrued","C","x"]],"ch":["cash","prepaid","equip"],"why":["Estimate it. Waiting for the bill would miss December.","قدّرها؛ انتظار الفاتورة يُسقطها من ديسمبر."]},
+{"t":"je","vars":{"x":[20000,90000,5000]},"q":["In January Sidra pays the SAR {x} salaries accrued in December.","في يناير دفعت السدرة رواتب {x} ريال كانت مستحقة من ديسمبر."],"l":[["accrued","D","x"],["cash","C","x"]],"ch":["salary","prepaid","retained"],"why":["No new expense. Only the debt is settled.","لا مصروف جديد، بل سداد الدين فقط."]}
+]},
+{"id":"accrue-effect","variants":[
+{"t":"mc","q":["If Sidra forgets to accrue December salaries, then at 31 December:","إذا نسيت السدرة إثبات استحقاق رواتب ديسمبر، ففي 31 ديسمبر:"],"o":[["Profit too high and liabilities too low","الربح أعلى والالتزامات أقل من الحقيقة"],["Profit too low and liabilities too high","الربح أقل والالتزامات أعلى"],["Only cash is wrong","الخطأ في النقد فقط"]],"why":["Both the expense and the debt are missing.","المصروف والدين كلاهما مفقودان."]},
+{"t":"num","vars":{"m":[6000,30000,3000]},"q":["Sidra pays utilities every 3 months, about {m} per quarter. After 2 unpaid months, how much should be accrued?","تسدد السدرة المرافق كل 3 أشهر بنحو {m} للربع. بعد شهرين دون سداد، كم المبلغ المستحق؟"],"a":"m*2/3","why":["Two of the three months are used: {m} ÷ 3 × 2 = {m*2/3}.","استُهلك شهران من ثلاثة: {m} ÷ 3 × 2 = {m*2/3}."]},
+{"t":"num","vars":{"l":[240000,600000,60000]},"q":["A loan of {l} carries 10% a year, paid each June. Accrued interest at 31 December after 6 months?","قرض {l} بفائدة 10% سنويًا تُدفع كل يونيو. كم الفائدة المستحقة في 31 ديسمبر بعد 6 أشهر؟"],"a":"l*10/100*6/12","why":["Loan × rate × time: {l} × 10% × 6/12 = {l*10/100*6/12}.","القرض × المعدل × المدة: {l} × 10% × 6/12 = {l*10/100*6/12}."]}
+]}
+]},
+{"day":17,"week":3,"id":"d17","title":["Accrued income","الإيرادات المستحقة"],
+"analogy":["You mowed the neighbour's lawn. They have not paid or been billed, but you have earned it.","أصلحت لجارك شيئًا ولم تطالبه بعد. لكنك استحققت الأجر."],
+"rule":["Earned but not yet billed: debit accrued income, credit revenue.","اكتُسب ولم يُفوتر: الإيرادات المستحقة مدينة والإيراد دائن."],
+"example":["Sidra finished SAR 18,000 of work in December, to be billed in January.","أنجزت السدرة أعمالًا بـ18,000 في ديسمبر ستُفوتر في يناير."],
+"ref":"IFRS 15.105, 15.107",
+"skills":[
+{"id":"je-accrue-rev","variants":[
+{"t":"je","vars":{"x":[5000,40000,1000]},"q":["Work worth SAR {x} is finished in December and will be billed in January.","أعمال بقيمة {x} ريال أُنجزت في ديسمبر وستُفوتر في يناير."],"l":[["accrev","D","x"],["service","C","x"]],"ch":["cash","unearned","accrued"],"why":["Earned in December, so it is December revenue.","اكتُسبت في ديسمبر فهي إيراد ديسمبر."]},
+{"t":"je","vars":{"x":[5000,40000,1000]},"q":["In January Sidra bills the SAR {x} already accrued as income.","في يناير أصدرت السدرة فاتورة بمبلغ {x} ريال سبق إثباته إيرادًا مستحقًا."],"l":[["ar","D","x"],["accrev","C","x"]],"ch":["service","cash","unearned"],"why":["Move it to receivables. Do not record revenue twice.","انقله إلى الذمم المدينة، ولا تسجل الإيراد مرتين."]},
+{"t":"je","vars":{"v":[60000,240000,20000]},"q":["A contract of SAR {v} is 25% complete at year end, nothing billed. Record the revenue (progress over time).","عقد بمبلغ {v} ريال أُنجز منه 25% في نهاية السنة دون فوترة. سجل الإيراد (يتحقق على مدى زمني)."],"l":[["accrev","D","v*25/100"],["service","C","v*25/100"]],"ch":["cash","unearned","ap"],"why":["Only the part done is earned: 25% × {v} = {v*25/100}.","المكتسب هو الجزء المنجز فقط: 25% × {v} = {v*25/100}."],"ref":"IFRS 15.35, 15.39","unsure":["IFRS 15 calls an unbilled right that still depends on more work a contract asset.","يسمي المعيار 15 الحق غير المفوتر المشروط بأداء إضافي «أصل العقد»."]}
+]},
+{"id":"accrev-flag","variants":[
+{"t":"flag","q":["Year-end accrued income list. Tap the items that should NOT be revenue yet.","قائمة الإيرادات المستحقة آخر السنة. اضغط البنود التي لا يجوز إثباتها إيرادًا بعد."],"r":[["Installation finished 28 Dec, customer signed","تركيب اكتمل 28 ديسمبر ووقّع العميل",false],["Project starting in March","مشروع يبدأ في مارس",true],["December maintenance done, not billed","صيانة ديسمبر نُفذت ولم تُفوتر",false],["Quote sent, not accepted","عرض سعر أُرسل ولم يُقبل",true]],"why":["No work and no contract means no revenue.","دون أداء ودون عقد لا إيراد."]},
+{"t":"flag","q":["Tap the accruals that need hard questions.","اضغط الاستحقاقات التي تستدعي أسئلة قوية."],"r":[["SAR 900,000 booked on 31 Dec, no timesheets","900,000 ريال قُيدت في 31 ديسمبر بلا سجلات عمل",true],["SAR 12,000 for completed work, signed report","12,000 ريال لعمل مكتمل بتقرير موقّع",false],["Round amount reversed every January","مبلغ مقرَّب يُعكس كل يناير",true],["Monthly service done, billed 2 Jan","خدمة شهرية نُفذت وفُوترت 2 يناير",false]],"why":["Late, round, unsupported and reversed entries are classic ways to move profit.","القيود المتأخرة والمقربة وغير المؤيدة والمعكوسة أساليب معروفة لنقل الربح."]},
+{"t":"flag","q":["Which of these support accrued income poorly?","أي مما يلي دليل ضعيف على الإيراد المستحق؟"],"r":[["An email from our own salesperson only","رسالة من مندوب مبيعاتنا فقط",true],["A delivery note signed by the customer","إشعار تسليم موقع من العميل",false],["A forecast in the budget","توقع في الموازنة",true],["A customer's written acceptance","قبول كتابي من العميل",false]],"why":["Evidence from the customer is stronger than our own hopes.","دليل العميل أقوى من توقعاتنا."]}
+]}
+]},
+{"day":18,"week":3,"id":"d18","title":["Prepayments","المصروفات المدفوعة مقدمًا"],
+"analogy":["A prepaid gym year: paying gives you a right to use it. Each month you use up one slice.","اشتراك نادٍ سنوي مدفوع: الدفع يمنحك حق الاستخدام، وكل شهر تستهلك جزءًا."],
+"rule":["Paid before use: an asset. Move a slice to expense as you use it.","دُفع قبل الاستخدام: أصل. وينتقل جزء منه إلى المصروف مع الاستخدام."],
+"example":["SAR 120,000 insurance for 12 months: SAR 10,000 expense each month.","تأمين 120,000 لمدة 12 شهرًا: مصروف 10,000 شهريًا."],
+"ref":"Conceptual Framework 4.3; IAS 1.27",
+"skills":[
+{"id":"je-prepay","variants":[
+{"t":"je","vars":{"x":[12000,120000,6000]},"q":["On 1 October Sidra pays SAR {x} for 12 months of insurance.","في 1 أكتوبر دفعت السدرة {x} ريال تأمينًا لمدة 12 شهرًا."],"l":[["prepaid","D","x"],["cash","C","x"]],"ch":["insurance","accrued","equip"],"why":["Nothing used yet: it is an asset.","لم يُستخدم شيء بعد: هو أصل."]},
+{"t":"je","vars":{"x":[12000,120000,12000]},"q":["Insurance of SAR {x} for 12 months started 1 October. Make the 31 December adjustment.","تأمين {x} ريال لمدة 12 شهرًا بدأ 1 أكتوبر. أجرِ تسوية 31 ديسمبر."],"l":[["insurance","D","x*3/12"],["prepaid","C","x*3/12"]],"ch":["cash","accrued","rent"],"why":["3 months used: {x} × 3/12 = {x*3/12}.","استُخدمت 3 أشهر: {x} × 3/12 = {x*3/12}."]},
+{"t":"je","vars":{"x":[6000,48000,3000]},"q":["Sidra paid SAR {x} rent for 3 months. One month has passed. Adjust.","دفعت السدرة {x} ريال إيجار 3 أشهر ومضى شهر. أجرِ التسوية."],"l":[["rent","D","x/3"],["prepaid","C","x/3"]],"ch":["cash","accrued","insurance"],"why":["One third is used: {x/3}.","استُخدم الثلث: {x/3}."]}
+]},
+{"id":"prepay-balance","variants":[
+{"t":"num","vars":{"m":[1000,8000,500],"u":[2,10,1]},"q":["A 12-month licence costs {m*12}. After {u} months, what is the prepaid balance?","رخصة لمدة 12 شهرًا تكلف {m*12}. بعد {u} أشهر، كم رصيد المدفوع مقدمًا؟"],"a":"m*(12-u)","why":["Unused months: {12-u} × {m} = {m*(12-u)}.","الأشهر المتبقية: {12-u} × {m} = {m*(12-u)}."]},
+{"t":"num","vars":{"m":[2000,9000,500]},"q":["On 1 September Sidra pays {m*12} rent for 12 months. Expense to 31 December?","في 1 سبتمبر دفعت السدرة {m*12} إيجار 12 شهرًا. كم المصروف حتى 31 ديسمبر؟"],"a":"m*4","why":["4 months × {m} = {m*4}.","4 أشهر × {m} = {m*4}."]},
+{"t":"num","vars":{"m":[1000,6000,500]},"q":["Prepaid account shows {m*6} before adjustment. It covers 1 July to 31 December. What should remain on 31 December?","رصيد المدفوع مقدمًا {m*6} قبل التسوية ويغطي من 1 يوليو إلى 31 ديسمبر. كم يجب أن يبقى في 31 ديسمبر؟"],"a":"0","why":["All 6 months are used. An old balance left here overstates assets.","استُخدمت الأشهر الستة كلها، وبقاء الرصيد يضخم الأصول."],"aud":["Ask for the dates behind every old prepayment.","اطلب تواريخ كل دفعة مقدمة قديمة."]}
+]}
+]},
+{"day":19,"week":3,"id":"d19","title":["Unearned revenue","الإيرادات غير المكتسبة"],
+"analogy":["A gift card: the shop has your money, but it still owes you the goods.","بطاقة الهدية: المتجر أخذ مالك لكنه ما زال مدينًا لك بالبضاعة."],
+"rule":["Cash received before delivery is a liability (contract liability), not revenue.","النقد المستلم قبل التسليم التزام (التزام العقد) وليس إيرادًا."],
+"example":["A customer pays SAR 60,000 in advance: debit cash, credit unearned revenue.","عميل يدفع 60,000 مقدمًا: من حـ/ النقد إلى حـ/ الإيرادات غير المكتسبة."],
+"ref":"IFRS 15.106",
+"skills":[
+{"id":"je-advance","variants":[
+{"t":"je","vars":{"x":[10000,90000,5000]},"q":["A customer pays SAR {x} in advance for an installation next month.","دفع عميل {x} ريال مقدمًا لتركيب الشهر القادم."],"l":[["cash","D","x"],["unearned","C","x"]],"ch":["service","ar","accrev"],"why":["Sidra owes the work: a liability.","السدرة مدينة بالعمل: التزام."]},
+{"t":"je","vars":{"x":[12000,60000,6000]},"q":["A customer pays SAR {x} today for a one-year maintenance contract starting tomorrow.","دفع عميل اليوم {x} ريال لعقد صيانة سنة يبدأ غدًا."],"l":[["cash","D","x"],["unearned","C","x"]],"ch":["service","prepaid","capital"],"why":["Nothing delivered yet.","لم يُنفذ شيء بعد."]},
+{"t":"je","vars":{"x":[2000,20000,1000]},"q":["Sidra sells gift vouchers for SAR {x} cash, not yet used.","باعت السدرة قسائم شراء بمبلغ {x} ريال نقدًا ولم تُستخدم بعد."],"l":[["cash","D","x"],["unearned","C","x"]],"ch":["rev","ar","inv"],"why":["Revenue comes when the voucher is used.","الإيراد يتحقق عند استخدام القسيمة."],"ref":"IFRS 15.B44–B47"}
+]},
+{"id":"advance-judge","variants":[
+{"t":"mc","q":["Sales books a customer's advance as revenue to hit target. The effect:","سجلت المبيعات دفعة العميل المقدمة إيرادًا لتحقيق المستهدف. الأثر:"],"o":[["Revenue overstated, liabilities understated","الإيرادات مضخمة والالتزامات ناقصة"],["Revenue understated","الإيرادات أقل من الحقيقة"],["Only cash is wrong","الخطأ في النقد فقط"]],"why":["The obligation to deliver has disappeared from the books.","التزام التسليم اختفى من الدفاتر."],"aud":["Test year-end sales back to delivery evidence.","اختبر مبيعات نهاية السنة مقابل أدلة التسليم."]},
+{"t":"mc","q":["An advance is non-refundable. When is it revenue?","الدفعة المقدمة غير قابلة للاسترداد. متى تصبح إيرادًا؟"],"o":[["When the goods or service are transferred","عند نقل السلعة أو الخدمة"],["When received, because it is non-refundable","عند استلامها لأنها غير قابلة للاسترداد"],["At year end","في نهاية السنة"]],"why":["Non-refundable does not mean earned.","عدم الاسترداد لا يعني الاكتساب."],"ref":"IFRS 15.B48–B51"},
+{"t":"mc","q":["Airline tickets sold in November for travel in January are, at 31 December:","تذاكر طيران بيعت في نوفمبر لرحلات يناير هي في 31 ديسمبر:"],"o":[["A liability","التزام"],["Revenue","إيراد"],["Equity","حقوق ملكية"]],"why":["The flight has not happened.","الرحلة لم تتم."]}
+]}
+]},
+{"day":20,"week":3,"id":"d20","title":["Earning the advance","اكتساب الدفعة المقدمة"],
+"analogy":["Each coffee on a prepaid card turns part of the shop's debt into its sale.","كل كوب من بطاقة مدفوعة يحول جزءًا من دين المقهى إلى مبيعات."],
+"rule":["As you deliver: debit unearned revenue, credit revenue.","مع التنفيذ: الإيرادات غير المكتسبة مدينة والإيراد دائن."],
+"example":["SAR 24,000 for 12 months of support: SAR 2,000 revenue a month.","24,000 ريال لدعم 12 شهرًا: إيراد 2,000 شهريًا."],
+"ref":"IFRS 15.31, 15.35(a)",
+"skills":[
+{"id":"je-earn","variants":[
+{"t":"je","vars":{"x":[12000,96000,12000]},"q":["SAR {x} was received for 12 months of support. 4 months are done. Adjust.","استُلم {x} ريال مقابل دعم 12 شهرًا ونُفذت 4 أشهر. أجرِ التسوية."],"l":[["unearned","D","x*4/12"],["service","C","x*4/12"]],"ch":["cash","accrev","ar"],"why":["{x} × 4/12 = {x*4/12} is now earned.","{x} × 4/12 = {x*4/12} أصبح مكتسبًا."]},
+{"t":"je","vars":{"x":[10000,80000,5000]},"q":["The installation paid in advance (SAR {x}) is now complete.","اكتمل التركيب المدفوع مقدمًا ({x} ريال)."],"l":[["unearned","D","x"],["service","C","x"]],"ch":["cash","ar","accrued"],"why":["The debt is settled by doing the work.","سُدد الدين بتنفيذ العمل."]},
+{"t":"je","vars":{"x":[10000,60000,2000]},"q":["Half of a SAR {x} prepaid order of goods is delivered. Record the revenue only.","سُلم نصف طلبية بضاعة مدفوعة مقدمًا قيمتها {x}. سجل الإيراد فقط."],"l":[["unearned","D","x/2"],["rev","C","x/2"]],"ch":["cash","inv","ar"],"why":["Half delivered: {x/2}.","سُلم النصف: {x/2}."]}
+]},
+{"id":"earn-balance","variants":[
+{"t":"num","vars":{"m":[1000,9000,500],"u":[2,9,1]},"q":["{m*12} received for a 12-month service. After {u} months, what is still a liability?","استُلم {m*12} مقابل خدمة 12 شهرًا. بعد {u} أشهر، كم المتبقي التزامًا؟"],"a":"m*(12-u)","why":["{12-u} months are still owed: {m*(12-u)}.","ما زال مستحقًا {12-u} أشهر: {m*(12-u)}."]},
+{"t":"num","vars":{"m":[1000,9000,500]},"q":["On 1 November a customer pays {m*6} for 6 months of service. Revenue to 31 December?","في 1 نوفمبر دفع عميل {m*6} مقابل خدمة 6 أشهر. كم الإيراد حتى 31 ديسمبر؟"],"a":"m*2","why":["2 months × {m} = {m*2}.","شهران × {m} = {m*2}."]},
+{"t":"num","vars":{"o":[20000,60000,1000],"n":[30000,90000,1000],"e":[10000,19000,1000]},"q":["Unearned revenue opens at {o}. New advances {n}. Work done against advances {e}. Closing balance?","رصيد الإيرادات غير المكتسبة أول الفترة {o}. دفعات جديدة {n}، ونُفذ مقابلها {e}. كم الرصيد الختامي؟"],"a":"o+n-e","why":["Opening + new advances − work done: {o} + {n} − {e} = {o+n-e}.","الافتتاحي + الدفعات الجديدة − المنفذ: {o} + {n} − {e} = {o+n-e}."]}
+]}
+]},
+{"day":21,"week":3,"id":"d21","title":["Week 3 drill","تمرين الأسبوع الثالث"],
+"analogy":["Four drawers: paid or received, early or late. Put each item in the right drawer.","أربعة أدراج: دفع أو قبض، مقدمًا أو لاحقًا. ضع كل بند في درجه."],
+"rule":["Paid early: asset. Received early: liability. Paid late: liability. Received late: asset.","دُفع مقدمًا: أصل. قُبض مقدمًا: التزام. يُدفع لاحقًا: التزام. يُقبض لاحقًا: أصل."],
+"example":["Prepaid rent (asset), advance from customer (liability), unpaid wages (liability), unbilled work (asset).","إيجار مقدم (أصل)، دفعة عميل (التزام)، أجور غير مدفوعة (التزام)، عمل غير مفوتر (أصل)."],
+"ref":"Conceptual Framework 4.3, 4.26",
+"skills":[
+{"id":"adj-sort","variants":[
+{"t":"sort","q":["At year end, is each one an asset or a liability?","في آخر السنة، هل كل بند أصل أم التزام؟"],"b":[["Asset","أصل"],["Liability","التزام"]],"i":[["Insurance paid for next year","تأمين مدفوع عن السنة القادمة",0],["Customer deposit for undelivered goods","عربون عميل عن بضاعة لم تُسلم",1],["December wages unpaid","أجور ديسمبر غير المدفوعة",1],["Finished work not yet billed","عمل منجز لم يُفوتر",0]],"why":["Ask: who still owes something to whom?","اسأل: من ما زال مدينًا لمن؟"]},
+{"t":"sort","q":["At year end, is each one an asset or a liability?","في آخر السنة، هل كل بند أصل أم التزام؟"],"b":[["Asset","أصل"],["Liability","التزام"]],"i":[["Rent received from a tenant for next quarter","إيجار مقبوض من مستأجر عن الربع القادم",1],["Software subscription paid in advance","اشتراك برنامج مدفوع مقدمًا",0],["Loan interest not yet paid","فائدة قرض لم تُدفع",1],["Interest earned on a deposit, not yet received","عائد وديعة مستحق لم يُقبض",0]],"why":["Early payment by us: asset. Early receipt by us: liability.","دفعنا مقدمًا: أصل. قبضنا مقدمًا: التزام."]},
+{"t":"sort","q":["Which kind of adjustment is each?","ما نوع كل تسوية؟"],"b":[["Accrual","استحقاق"],["Deferral","تأجيل (مقدم)"]],"i":[["Unbilled electricity","كهرباء غير مفوترة",0],["Advance from customer","دفعة مقدمة من عميل",1],["Commission earned, not received","عمولة مكتسبة لم تُقبض",0],["Prepaid rent","إيجار مدفوع مقدمًا",1]],"why":["Accrual: the event came before cash. Deferral: cash came before the event.","الاستحقاق: الحدث قبل النقد. التأجيل: النقد قبل الحدث."]}
+]},
+{"id":"profit-adjust","variants":[
+{"t":"num","vars":{"p":[100000,300000,5000],"a":[5000,30000,1000],"r":[31000,60000,1000]},"q":["Draft profit {p}. Missing: accrued salaries {a}, and unbilled finished work {r}. Correct profit?","الربح المبدئي {p}. ناقص: رواتب مستحقة {a}، وعمل منجز غير مفوتر {r}. كم الربح الصحيح؟"],"a":"p-a+r","why":["Take away the missing expense, add the missing revenue: {p} − {a} + {r} = {p-a+r}.","اطرح المصروف الناقص وأضف الإيراد الناقص: {p} − {a} + {r} = {p-a+r}."]},
+{"t":"num","vars":{"p":[100000,300000,5000],"a":[10000,40000,1000]},"q":["Draft profit {p} includes a customer advance of {a} booked as revenue. Correct profit?","الربح المبدئي {p} يتضمن دفعة عميل مقدمة {a} سُجلت إيرادًا. كم الربح الصحيح؟"],"a":"p-a","why":["Remove the unearned amount: {p-a}.","استبعد المبلغ غير المكتسب: {p-a}."]},
+{"t":"num","vars":{"p":[100000,300000,6000],"m":[1000,4000,500]},"q":["Draft profit {p}. The whole annual insurance {m*12} was expensed, but 9 months are unused. Correct profit?","الربح المبدئي {p}. حُمّل تأمين السنة كله {m*12} مصروفًا رغم بقاء 9 أشهر. كم الربح الصحيح؟"],"a":"p+m*9","why":["Add back the unused part: {p} + {m*9} = {p+m*9}.","أعد الجزء غير المستخدم: {p} + {m*9} = {p+m*9}."]}
+]}
+]}
+]

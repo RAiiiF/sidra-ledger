@@ -1,0 +1,103 @@
+[
+{"day":22,"week":4,"id":"d22","title":["What depreciation is","ما هو الاستهلاك"],
+"analogy":["A water jar you bought once and drink from for years. Depreciation is how much you drank this year.","جرة ماء اشتريتها مرة وتشرب منها سنوات. الاستهلاك هو ما شربته هذه السنة."],
+"rule":["Spread the cost, less residual value, over the useful life. No cash moves.","وزّع التكلفة بعد طرح القيمة المتبقية على العمر الإنتاجي. لا يتحرك أي نقد."],
+"example":["A machine costing SAR 100,000, residual 10,000, life 5 years: SAR 18,000 a year.","آلة تكلفتها 100,000 وقيمتها المتبقية 10,000 وعمرها 5 سنوات: 18,000 سنويًا."],
+"ref":"IAS 16.6, 16.50",
+"skills":[
+{"id":"dep-meaning","variants":[
+{"t":"mc","q":["Depreciation is:","الاستهلاك هو:"],"o":[["Spreading an asset's cost over its useful life","توزيع تكلفة الأصل على عمره الإنتاجي"],["Saving cash to replace the asset","ادخار نقد لاستبدال الأصل"],["Updating the asset to market value","تحديث الأصل إلى القيمة السوقية"]],"why":["It is allocation, not saving and not valuation.","هو توزيع لا ادخار ولا تقييم."]},
+{"t":"mc","q":["This year's depreciation of SAR 80,000 changes cash by:","استهلاك هذه السنة 80,000 ريال يغير النقد بمقدار:"],"o":[["Nothing","لا شيء"],["Down 80,000","ينقص 80,000"],["Up 80,000","يزيد 80,000"]],"why":["Cash left when the asset was paid for.","خرج النقد عند دفع ثمن الأصل."]},
+{"t":"mc","q":["Which asset is normally NOT depreciated?","أي أصل لا يُستهلك عادةً؟"],"o":[["Land","الأرض"],["A building","مبنى"],["A delivery van","سيارة توصيل"]],"why":["Land usually has an unlimited useful life.","عمر الأرض الإنتاجي غير محدود عادةً."],"ref":"IAS 16.58"}
+]},
+{"id":"dep-cost","variants":[
+{"t":"num","vars":{"p":[80000,300000,5000],"d":[1000,9000,500],"i":[2000,12000,500],"t":[1000,8000,500]},"q":["Machine price {p}, delivery {d}, installation {i}, staff training {t}. What is its cost?","سعر الآلة {p}، النقل {d}، التركيب {i}، تدريب الموظفين {t}. كم تكلفتها؟"],"a":"p+d+i","why":["Training is an expense. Cost = {p+d+i}.","التدريب مصروف. التكلفة = {p+d+i}."],"ref":"IAS 16.16–16.19"},
+{"t":"mc","q":["Which is part of the cost of new equipment?","أي مما يلي ضمن تكلفة المعدات الجديدة؟"],"o":[["Testing that it works before use","اختبار تشغيلها قبل الاستخدام"],["Losses in its first weeks of use","خسائر الأسابيع الأولى من الاستخدام"],["General head office costs","مصاريف المقر العامة"]],"why":["Costs needed to make it ready are capitalised.","التكاليف اللازمة لتجهيزها تُرسمل."],"ref":"IAS 16.17(e), 16.19–16.20"},
+{"t":"mc","q":["Management adds opening-party costs to a new machine's cost. Effect on this year:","أضافت الإدارة تكاليف حفل الافتتاح إلى تكلفة آلة جديدة. أثر ذلك على هذه السنة:"],"o":[["Profit and assets overstated","الربح والأصول مضخمة"],["Profit understated","الربح أقل من الحقيقة"],["No effect","لا أثر"]],"why":["A cost that should be an expense sits in assets.","تكلفة يجب أن تكون مصروفًا بقيت ضمن الأصول."],"ref":"IAS 16.19","aud":["Sample the additions to property and equipment.","افحص عينة من إضافات العقارات والمعدات."]}
+]}
+]},
+{"day":23,"week":4,"id":"d23","title":["Straight-line","طريقة القسط الثابت"],
+"analogy":["Cutting a cake into equal slices, one slice each year. Keep the plate: that is the residual value.","قطّع الكعكة شرائح متساوية، شريحة كل سنة، واحتفظ بالطبق: هو القيمة المتبقية."],
+"rule":["Yearly depreciation = (cost − residual value) ÷ useful life.","الاستهلاك السنوي = (التكلفة − القيمة المتبقية) ÷ العمر الإنتاجي."],
+"example":["(60,000 − 10,000) ÷ 5 = 10,000 a year.","(60,000 − 10,000) ÷ 5 = 10,000 سنويًا."],
+"ref":"IAS 16.62",
+"skills":[
+{"id":"sl-annual","variants":[
+{"t":"num","vars":{"y":[4,8,1],"k":[5000,20000,1000],"r":[5000,30000,5000]},"q":["Cost {k*y+r}, residual value {r}, life {y} years. Yearly depreciation?","التكلفة {k*y+r}، القيمة المتبقية {r}، العمر {y} سنوات. كم الاستهلاك السنوي؟"],"a":"k","why":["Take off residual value, then divide by the years: ({k*y+r} − {r}) ÷ {y} = {k}.","اطرح القيمة المتبقية ثم اقسم على السنوات: ({k*y+r} − {r}) ÷ {y} = {k}."]},
+{"t":"num","vars":{"y":[3,6,1],"k":[1000,9000,500]},"q":["Sidra's laptops cost {k*y}, no residual value, {y}-year life. Yearly charge?","حواسيب السدرة تكلفتها {k*y} دون قيمة متبقية وعمرها {y} سنوات. كم القسط السنوي؟"],"a":"k","why":["Cost divided by years: {k*y} ÷ {y} = {k}.","التكلفة ÷ السنوات: {k*y} ÷ {y} = {k}."]},
+{"t":"num","vars":{"y":[5,10,5],"k":[10000,40000,2000],"r":[20000,80000,10000]},"q":["A fit-out costs {k*y+r} with residual value {r} over {y} years. What is the total depreciable amount?","تجهيزات تكلفتها {k*y+r} وقيمتها المتبقية {r} على {y} سنوات. كم المبلغ القابل للاستهلاك؟"],"a":"k*y","why":["Cost − residual = {k*y}.","التكلفة − القيمة المتبقية = {k*y}."],"ref":"IAS 16.6"}
+]},
+{"id":"sl-monthly","variants":[
+{"t":"num","vars":{"m":[500,4000,100]},"q":["A van costs {m*60}, no residual, 5 years. Monthly depreciation?","سيارة تكلفتها {m*60} دون قيمة متبقية وعمرها 5 سنوات. كم الاستهلاك الشهري؟"],"a":"m","why":["{m*60} ÷ 60 months = {m}.","{m*60} ÷ 60 شهرًا = {m}."]},
+{"t":"mc","q":["Management raises useful life from 5 to 10 years. Yearly profit:","رفعت الإدارة العمر الإنتاجي من 5 إلى 10 سنوات. الربح السنوي:"],"o":[["Goes up, because the charge falls","يرتفع لأن القسط ينخفض"],["Goes down","ينخفض"],["Does not change","لا يتغير"]],"why":["The same cost is spread over more years.","التكلفة نفسها موزعة على سنوات أكثر."],"aud":["What evidence supports the longer life?","ما الدليل على العمر الأطول؟"]},
+{"t":"mc","q":["A higher residual value estimate makes yearly depreciation:","رفع تقدير القيمة المتبقية يجعل الاستهلاك السنوي:"],"o":[["Lower","أقل"],["Higher","أكبر"],["The same","كما هو"]],"why":["Less of the cost is left to spread.","يقل المبلغ المطلوب توزيعه."]}
+]}
+]},
+{"day":24,"week":4,"id":"d24","title":["Entry and carrying amount","القيد والمبلغ الدفتري"],
+"analogy":["An odometer: the car stays, and the distance used keeps adding up beside it.","كعداد المسافة: السيارة باقية، والمسافة المستخدمة تتراكم بجانبها."],
+"rule":["Debit depreciation expense, credit accumulated depreciation. Carrying amount = cost − accumulated depreciation (and any impairment).","مصروف الاستهلاك مدين ومجمع الاستهلاك دائن. المبلغ الدفتري = التكلفة − مجمع الاستهلاك (وأي هبوط)."],
+"example":["Cost 60,000, accumulated 20,000: carrying amount 40,000.","التكلفة 60,000 والمجمع 20,000: المبلغ الدفتري 40,000."],
+"ref":"IAS 16.6, 16.48",
+"skills":[
+{"id":"je-dep","variants":[
+{"t":"je","vars":{"x":[4000,60000,1000]},"q":["Record the year's depreciation of SAR {x} on equipment.","سجل استهلاك السنة للمعدات بمبلغ {x} ريال."],"l":[["depexp","D","x"],["accdep","C","x"]],"ch":["cash","equip","loss"],"why":["Cost stays; the contra account grows.","التكلفة تبقى والحساب المقابل يزيد."]},
+{"t":"je","vars":{"y":[4,8,1],"k":[2000,20000,1000]},"q":["A machine costs SAR {k*y}, no residual, {y} years. Record one full year.","آلة تكلفتها {k*y} دون قيمة متبقية وعمرها {y} سنوات. سجل استهلاك سنة كاملة."],"l":[["depexp","D","k"],["accdep","C","k"]],"ch":["cash","equip","ap"],"why":["Cost divided by years: {k*y} ÷ {y} = {k}.","التكلفة ÷ السنوات: {k*y} ÷ {y} = {k}."]},
+{"t":"je","vars":{"m":[500,5000,100]},"q":["Vans depreciate SAR {m*12} a year. Record one month.","تُستهلك السيارات {m*12} سنويًا. سجل قسط شهر واحد."],"l":[["depexp","D","m"],["accdep","C","m"]],"ch":["cash","vehicle","rent"],"why":["Yearly charge ÷ 12 months: {m*12} ÷ 12 = {m}.","قسط السنة ÷ 12 شهرًا: {m*12} ÷ 12 = {m}."]}
+]},
+{"id":"carrying","variants":[
+{"t":"num","vars":{"k":[5000,20000,1000],"u":[2,4,1]},"q":["Cost {k*6}, no residual, 6 years. Carrying amount after {u} years?","التكلفة {k*6} دون قيمة متبقية على 6 سنوات. كم المبلغ الدفتري بعد {u} سنوات؟"],"a":"k*(6-u)","why":["Cost − years used × yearly charge: {k*6} − {u} × {k} = {k*(6-u)}.","التكلفة − السنوات المنقضية × القسط: {k*6} − {u} × {k} = {k*(6-u)}."]},
+{"t":"num","vars":{"c":[100000,400000,5000],"a":[20000,90000,5000]},"q":["Equipment cost {c}, accumulated depreciation {a}. Carrying amount?","تكلفة المعدات {c} ومجمع الاستهلاك {a}. كم المبلغ الدفتري؟"],"a":"c-a","why":["Cost − accumulated depreciation: {c} − {a} = {c-a}.","التكلفة − مجمع الاستهلاك: {c} − {a} = {c-a}."]},
+{"t":"num","vars":{"k":[5000,20000,1000],"r":[10000,30000,5000]},"q":["Cost {k*5+r}, residual {r}, 5 years. Carrying amount after 3 years?","التكلفة {k*5+r} والقيمة المتبقية {r} على 5 سنوات. كم المبلغ الدفتري بعد 3 سنوات؟"],"a":"k*2+r","why":["Accumulated: {k*3}. {k*5+r} − {k*3} = {k*2+r}.","المجمع: {k*3}. {k*5+r} − {k*3} = {k*2+r}."]}
+]}
+]},
+{"day":25,"week":4,"id":"d25","title":["When it starts and stops","متى يبدأ ومتى يتوقف"],
+"analogy":["A phone battery ages from the day the phone is ready for you, even while it waits in a drawer.","بطارية الجوال تتقادم من يوم جاهزيته لك، ولو بقي في الدرج."],
+"rule":["Start when the asset is ready for use. Stop when derecognised or classified as held for sale. Idle assets still depreciate.","يبدأ عند جاهزية الأصل للاستخدام ويتوقف عند استبعاده أو تصنيفه محتفظًا به للبيع. والأصل المتوقف يُستهلك."],
+"example":["Ready 1 October, yearly charge 12,000: 3,000 in the year to 31 December.","جاهز في 1 أكتوبر وقسطه السنوي 12,000: استهلاك السنة حتى 31 ديسمبر 3,000."],
+"ref":"IAS 16.55",
+"skills":[
+{"id":"part-year","variants":[
+{"t":"num","vars":{"m":[500,5000,100]},"q":["Cost {m*60}, no residual, 5 years, ready for use 1 April. Depreciation to 31 December?","التكلفة {m*60} دون قيمة متبقية على 5 سنوات، وجاهز للاستخدام 1 أبريل. كم الاستهلاك حتى 31 ديسمبر؟"],"a":"m*9","why":["9 months × {m} = {m*9}.","9 أشهر × {m} = {m*9}."]},
+{"t":"num","vars":{"m":[500,5000,100]},"q":["Bought 1 June, installed and ready 1 September. Yearly depreciation {m*12}. Charge to 31 December?","اشتُري 1 يونيو وأصبح جاهزًا 1 سبتمبر. الاستهلاك السنوي {m*12}. كم قسط السنة حتى 31 ديسمبر؟"],"a":"m*4","why":["From ready date: 4 months = {m*4}.","من تاريخ الجاهزية: 4 أشهر = {m*4}."]},
+{"t":"num","vars":{"m":[500,5000,100]},"q":["An asset with yearly depreciation {m*12} is classified as held for sale on 1 May. Depreciation this year (from 1 January)?","أصل استهلاكه السنوي {m*12} صُنف محتفظًا به للبيع في 1 مايو. كم استهلاك السنة من 1 يناير؟"],"a":"m*4","why":["Stop at 1 May: 4 months = {m*4}.","يتوقف في 1 مايو: 4 أشهر = {m*4}."],"ref":"IAS 16.55; IFRS 5.25"}
+]},
+{"id":"start-stop","variants":[
+{"t":"mc","q":["A machine stands idle for 3 months (straight-line). Depreciation:","آلة متوقفة 3 أشهر (قسط ثابت). الاستهلاك:"],"o":[["Continues","يستمر"],["Stops","يتوقف"],["Doubles","يتضاعف"]],"why":["Idleness does not stop it under a time-based method.","التوقف لا يوقفه في الطرق المبنية على الزمن."]},
+{"t":"mc","q":["A new building is bought in March and can be used from July. Depreciation starts:","مبنى اشتُري في مارس وأصبح صالحًا للاستخدام من يوليو. يبدأ الاستهلاك:"],"o":[["July","يوليو"],["March","مارس"],["When first paid for","عند أول دفعة"]],"why":["It starts when available for use.","يبدأ عندما يصبح متاحًا للاستخدام."]},
+{"t":"mc","q":["A plant is ready but management delays first use to the new year. Depreciation this year:","مصنع جاهز لكن الإدارة أجلت تشغيله للعام الجديد. استهلاك هذه السنة:"],"o":[["Is still charged from the ready date","يُحمل من تاريخ الجاهزية"],["Is zero","صفر"],["Is optional","اختياري"]],"why":["Ready means start, used or not.","الجاهزية تعني البدء سواء استُخدم أم لا."],"aud":["Check assets still under construction that are really in use.","افحص مشاريع تحت التنفيذ وهي مستخدمة فعلًا."]}
+]}
+]},
+{"day":26,"week":4,"id":"d26","title":["Other methods","طرق أخرى"],
+"analogy":["A new car loses more value early; a printer wears out per page. Choose the pattern that fits the use.","السيارة الجديدة تفقد أكثر في البداية، والطابعة تتآكل بعدد الصفحات. اختر النمط المناسب للاستخدام."],
+"rule":["Diminishing balance: rate × carrying amount. Units of production: by output. Method must follow how benefits are used.","الرصيد المتناقص: النسبة × المبلغ الدفتري. وحدات الإنتاج: حسب الإنتاج. يجب أن تعكس الطريقة نمط استهلاك المنافع."],
+"example":["20% diminishing on 100,000: year 1 is 20,000, year 2 is 16,000.","20% متناقص على 100,000: السنة الأولى 20,000 والثانية 16,000."],
+"ref":"IAS 16.60–16.62A",
+"skills":[
+{"id":"dim-balance","variants":[
+{"t":"num","vars":{"c":[100000,500000,10000]},"q":["Cost {c}, 20% diminishing balance. Depreciation in year 2?","التكلفة {c} بطريقة الرصيد المتناقص 20%. كم استهلاك السنة الثانية؟"],"a":"c*80/100*20/100","why":["Carrying amount after year 1: {c*80/100}. × 20% = {c*80/100*20/100}.","المبلغ الدفتري بعد السنة الأولى: {c*80/100} × 20% = {c*80/100*20/100}."]},
+{"t":"num","vars":{"c":[100000,500000,10000]},"q":["Cost {c}, 30% diminishing balance. Carrying amount after 2 years?","التكلفة {c} بالرصيد المتناقص 30%. كم المبلغ الدفتري بعد سنتين؟"],"a":"c*70/100*70/100","why":["Each year keeps 70% of the balance: {c} × 70% × 70% = {c*70/100*70/100}.","يبقى كل سنة 70% من الرصيد: {c} × 70% × 70% = {c*70/100*70/100}."]}
+]},
+{"id":"units","variants":[
+{"t":"num","vars":{"r":[2,9,1],"u":[5000,30000,1000]},"q":["Machine cost {r*100000}, no residual, total capacity 100,000 units. It made {u} units. Depreciation?","آلة تكلفتها {r*100000} دون قيمة متبقية وطاقتها 100,000 وحدة، أنتجت {u} وحدة. كم الاستهلاك؟"],"a":"r*u","why":["{r} per unit × {u} = {r*u}.","{r} لكل وحدة × {u} = {r*u}."]},
+{"t":"mc","q":["Which method is NOT allowed for equipment?","أي طريقة غير مسموح بها للمعدات؟"],"o":[["Based on the revenue the asset generates","المبنية على الإيراد الناتج عن الأصل"],["Straight-line","القسط الثابت"],["Units of production","وحدات الإنتاج"]],"why":["Revenue reflects prices and selling, not how the asset is used up.","الإيراد يعكس الأسعار والبيع لا استهلاك الأصل."],"ref":"IAS 16.62A"},
+{"t":"mc","q":["A company switches method only to raise this year's profit. You should:","غيرت شركة الطريقة فقط لرفع ربح السنة. ينبغي:"],"o":[["Challenge it: a change needs a changed use pattern","الاعتراض: التغيير يتطلب تغير نمط الاستخدام"],["Accept it: methods are free choice","القبول: الطرق اختيار حر"],["Accept it if disclosed","القبول ما دام مفصحًا عنه"]],"why":["The method follows the pattern of benefits, not the target.","الطريقة تتبع نمط المنافع لا المستهدف."],"ref":"IAS 16.61"}
+]}
+]},
+{"day":27,"week":4,"id":"d27","title":["New estimates and disposals","تغيير التقدير والاستبعاد"],
+"analogy":["When a trip takes longer than planned, you re-plan the road ahead. You do not redrive the past.","إذا طالت الرحلة أعدت تخطيط الطريق المتبقي، ولا تعيد ما قطعته."],
+"rule":["New estimate: spread the remaining amount over the remaining life. Disposal: gain or loss = proceeds − carrying amount.","التقدير الجديد: وزّع المتبقي على العمر المتبقي. الاستبعاد: المكسب أو الخسارة = المتحصلات − المبلغ الدفتري."],
+"example":["Carrying 40,000, sold for 45,000: gain 5,000. It is not sales revenue.","المبلغ الدفتري 40,000 وبيع بـ45,000: مكسب 5,000، وليس إيراد مبيعات."],
+"ref":"IAS 16.51, 16.68, 16.71; IAS 8 (changes in estimates)",
+"skills":[
+{"id":"new-estimate","variants":[
+{"t":"num","vars":{"k":[2000,20000,1000]},"q":["Carrying amount {k*6}, no residual. Remaining life is revised to 3 years. New yearly charge?","المبلغ الدفتري {k*6} دون قيمة متبقية، وعُدل العمر المتبقي إلى 3 سنوات. كم القسط الجديد؟"],"a":"k*2","why":["{k*6} ÷ 3 = {k*2}. Past years stay as they were.","{k*6} ÷ 3 = {k*2}. السنوات السابقة تبقى كما هي."]},
+{"t":"num","vars":{"k":[2000,20000,1000],"r":[5000,20000,5000]},"q":["Carrying amount {k*4+r}. Residual is now {r}, remaining life 4 years. New yearly charge?","المبلغ الدفتري {k*4+r}. القيمة المتبقية أصبحت {r} والعمر المتبقي 4 سنوات. كم القسط الجديد؟"],"a":"k","why":["Remaining amount over remaining life: ({k*4+r} − {r}) ÷ 4 = {k}.","المبلغ المتبقي على العمر المتبقي: ({k*4+r} − {r}) ÷ 4 = {k}."]},
+{"t":"mc","q":["A change in useful life is applied:","تغيير العمر الإنتاجي يُطبق:"],"o":[["From now on","من الآن فصاعدًا"],["By restating past years","بتعديل السنوات السابقة"],["Only when the asset is sold","عند بيع الأصل فقط"]],"why":["It is a change in estimate, not an error.","هو تغيير في تقدير لا تصحيح خطأ."],"ref":"IAS 16.51; IAS 8"}
+]},
+{"id":"disposal","variants":[
+{"t":"num","vars":{"c":[80000,200000,5000],"a":[40000,70000,5000],"g":[2000,15000,1000]},"q":["Cost {c}, accumulated depreciation {a}, sold for {c-a+g}. What is the gain?","التكلفة {c} ومجمع الاستهلاك {a} وبيع بمبلغ {c-a+g}. كم المكسب؟"],"a":"g","why":["Carrying amount {c-a}. {c-a+g} − {c-a} = {g}.","المبلغ الدفتري {c-a}. {c-a+g} − {c-a} = {g}."]},
+{"t":"num","vars":{"c":[80000,200000,5000],"a":[40000,60000,5000],"l":[2000,15000,1000]},"q":["Cost {c}, accumulated depreciation {a}, sold for {c-a-l}. What is the loss?","التكلفة {c} ومجمع الاستهلاك {a} وبيع بمبلغ {c-a-l}. كم الخسارة؟"],"a":"l","why":["Carrying amount − proceeds: {c-a} − {c-a-l} = {l}.","المبلغ الدفتري − المتحصلات: {c-a} − {c-a-l} = {l}."]},
+{"t":"je","vars":{"c":[80000,200000,5000],"a":[40000,60000,5000],"g":[2000,15000,1000]},"q":["Equipment cost {c}, accumulated depreciation {a}, sold for {c-a+g} cash. Record the sale.","معدات تكلفتها {c} ومجمعها {a} بيعت بمبلغ {c-a+g} نقدًا. سجل البيع."],"l":[["cash","D","c-a+g"],["accdep","D","a"],["equip","C","c"],["gain","C","g"]],"ch":["rev","loss"],"why":["Remove cost and accumulated depreciation; the difference is a gain, not revenue.","أزل التكلفة والمجمع، والفرق مكسب لا إيراد."],"ref":"IAS 16.68"}
+]}
+]}
+]
